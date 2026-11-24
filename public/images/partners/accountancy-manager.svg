@@ -1,0 +1,1775 @@
+<!DOCTYPE html>
+<html lang="en-IE" translate="no" data-hxvj="id3297597 p1CB49EBAAB" data-hxvjc="2">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="ie=edge">
+<meta name="google" content="notranslate" />
+<meta name="author" content="BRIGHT - WebOps (MG.AT.SS)">
+<!--─────────────────────────────────────────────────────────────────
+ ░▒▒▓▒░░░░█▀▄░█▀▄░▀█▀░█▀▀░█░█░▀█▀░░░▒▓▒▒░░  DISCOVER A BRIGHTER WAY
+ ░░▒▓▒▒░░░█▀▄░█▀▄░░█░░█░█░█▀█░░█░░░▒▒▓▒░░  OF DOING BUSINESS!
+ ░░░▒▓▒▒░░▀▀░░▀░▀░▀▀▀░▀▀▀░▀░▀░░▀░░▒▒▓▒░░  BRIGHTSG.COM
+──────────────────────────────────────────────────────────────────-->
+
+<!-- FAVICONS -->
+<link rel="icon" type="image/png" href="https://brightsg.com/favicon-96x96.png?v=B98a988a439" sizes="96x96" />
+<link rel="icon" type="image/svg+xml" href="https://brightsg.com/favicon.svg?v=B98a988a439" />
+<link rel="shortcut icon" href="https://brightsg.com/favicon.ico?v=B98a988a439" />
+<link rel="apple-touch-icon" sizes="180x180" href="https://brightsg.com/apple-touch-icon.png?v=B98a988a439" />
+<meta name="apple-mobile-web-app-title" content="Bright" />
+<link rel="manifest" href="https://brightsg.com/site.webmanifest?v=B98a988a439" />
+
+<!-- CORE META -->
+<title>BrightManager | Practice Management Software for Accountants </title>
+<meta name="description" content="Accounting practice management software: manage every client, accounting task, deadline and team member&#039;s capacity from one hub, from onboarding to filing.">
+
+<!-- OPEN GRAPH META -->
+<link rel="canonical" href="https://brightsg.com/ie/products/brightmanager">
+<link rel="alternate" hreflang="en-GB" href="https://brightsg.com/products/brightmanager">
+<link rel="alternate" hreflang="en-IE" href="https://brightsg.com/ie/products/brightmanager">
+<link rel="alternate" hreflang="x-default" href="https://brightsg.com/products/brightmanager">
+<meta property="og:url" content="https://brightsg.com/ie/products/brightmanager">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BrightManager | Practice Management Software for Accountants ">
+<meta property="og:description" content="Accounting practice management software: manage every client, accounting task, deadline and team member&#039;s capacity from one hub, from onboarding to filing.">
+<meta property="og:image" content="https://brightsg.com/_assets/gfx/opengraph_default.png">
+
+
+<!-- GLOBAL STYLES -->
+<link rel="stylesheet" href="https://brightsg.com/_assets/site-min/mg_global.css?v=B98a988a439">
+<script nonce="d1sinvlUVzXanOgwGJ7X6bZk" type="text/javascript" src="https://brightsg.com/_assets/site-min/mg_global.js?v=B98a988a439" defer></script>
+
+<!-- HEAD_INTEGRATIONS -->
+<!-- CONSENT DEFAULTS + COOKIEYES -->
+<script nonce="d1sinvlUVzXanOgwGJ7X6bZk">
+window.dataLayer = window.dataLayer || [];
+function gtag() { dataLayer.push(arguments); }
+gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', functionality_storage: 'denied', personalization_storage: 'denied', security_storage: 'granted', wait_for_update: 2000 });
+</script>
+<script nonce="d1sinvlUVzXanOgwGJ7X6bZk" id="cookieyes" type="text/javascript" src="https://cdn-cookieyes.com/client_data/0c78d73e3d6707922f79c077d6ffa54e/script.js"></script>
+<!-- GOOGLE TAG MANAGER -->
+<script nonce="d1sinvlUVzXanOgwGJ7X6bZk">(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5ZZG8ZK');</script>
+<link nonce="d1sinvlUVzXanOgwGJ7X6bZk" rel="stylesheet" href="https://brightsg.com/_assets/site-min/mg_wireframekit.css?v=B98a988a439">
+<link nonce="d1sinvlUVzXanOgwGJ7X6bZk" rel="stylesheet" href="https://brightsg.com/_assets/site-min/mg_slider.css?v=B98a988a439">
+<link nonce="d1sinvlUVzXanOgwGJ7X6bZk" rel="stylesheet" href="https://brightsg.com/_assets/site-min/mg_callout.css?v=B98a988a439">
+<link nonce="d1sinvlUVzXanOgwGJ7X6bZk" rel="stylesheet" href="https://brightsg.com/_assets/site-min/mg_expander.css?v=B98a988a439">
+<link nonce="d1sinvlUVzXanOgwGJ7X6bZk" rel="stylesheet" href="https://brightsg.com/_assets/site-min/mg_toggle.css?v=B98a988a439">
+
+<script nonce="d1sinvlUVzXanOgwGJ7X6bZk" type="speculationrules"> { "prefetch": [{ "source": "document", "where": { "href_matches": "/*" }, "eagerness": "moderate" }] } </script>
+</head>
+
+
+<body class="mg_lang_ltr mg_loc_ie">
+<!-- PAGE BODY -->
+<!-- GOOGLE TAG MANAGER (NOSCRIPT) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5ZZG8ZK" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<a class="skip-link" href="#main">Skip to content</a>
+    
+    <div class="announcer bg-grad bg-grad-paledark">
+        <div class="container cluster cluster-s cluster-center">
+            <span class="cluster cluster-2xs cluster-center">
+            <b>Our website has a fresh new look! </b>
+            </span>
+            <a class="btn btn-s btn-or-500  btn-pill btn-solid btn-or-solid" href="https://brightsg.com/ie/resources/thats-bright-house-of-products-to-house-of-purpose" aria-label="Read about That's Bright">Read about That's Bright</a>
+        </div>
+    </div>
+    <nav class="navbar navbar-concave bg-grad bg-grad-navbar navbar-floating" aria-label="Main" data-cta-fit-pending>
+        <span class="navbar-shadow" aria-hidden="true" role="presentation"></span>
+        <div class="cluster cluster-between">
+            <a class="navbar-brand" href="/ie/" aria-label="Bright Home">
+                <svg class="logo-dark" width="125" height="40" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#brightlogo"></use></g></svg>
+            </a>
+            <div id="ref-nav" class="navbar-secondary">
+                <div class="navbar-secondary-scroll">
+                    <ul role="list" class="cluster cluster-3xs navbar-links">
+                <li>
+                    <details class="navbar-menu navbar-menu-mega" name="ref-nav-menu">
+                        <summary>Who We Help</summary>
+                        <div class="navbar-menu-panel">
+                            <div class="grid grid-s">
+                                
+                <div class="stack stack-s">
+                    <small class="eyebrow" id="eyebrow-by-role">BY ROLE</small>
+                    <ul role="list" class="stack stack-3xs" aria-labelledby="eyebrow-by-role">
+                        
+    <li>
+        <a href="https://brightsg.com/ie/for/accountants">
+            <svg width="24" height="24" class="ico ico-frame-square ico-2xl fg-hue-white bg-hue-sb-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#calculator"></use></g></svg>
+            <span class="navbar-item-label">Accountants & Practices<span>The right tools for every part of the practice</span></span>
+        </a>
+    </li>
+    <li>
+        <a href="https://brightsg.com/ie/for/bureaus">
+            <svg width="24" height="24" class="ico ico-frame-square ico-2xl fg-hue-white bg-hue-sb-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#briefcase"></use></g></svg>
+            <span class="navbar-item-label">Payroll Bureaus<span>Process more payrolls, win more clients</span></span>
+        </a>
+    </li>
+    <li>
+        <a href="https://brightsg.com/ie/for/businesses">
+            <svg width="24" height="24" class="ico ico-frame-square ico-2xl fg-hue-white bg-hue-sb-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#building-skyscraper"></use></g></svg>
+            <span class="navbar-item-label">Businesses<span>Everything you need to manage people and pay</span></span>
+        </a>
+    </li>
+                    </ul>
+                </div>
+                <div class="stack stack-s">
+                    <small class="eyebrow" id="eyebrow-by-industry">BY INDUSTRY</small>
+                    <ul role="list" class="stack stack-3xs" aria-labelledby="eyebrow-by-industry">
+                        
+    <li>
+        <a href="https://brightsg.com/ie/for/businesses">
+            <svg width="24" height="24" class="ico ico-frame-square ico-2xl fg-hue-white bg-hue-or-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#tools"></use></g></svg>
+            <span class="navbar-item-label">SME Business<span>Expert solutions for your business needs</span></span>
+        </a>
+    </li>
+                    </ul>
+                </div>
+                                <div class="switcher">
+    <a class="navbar-feature navbar-feature-card card-or stack" href="https://brightsg.com/ie/connected-suite">
+    <p class="txt-h2">EXPLORE BRIGHT CONNECTED SUITE 
+
+ <svg width="24" height="24" class="ico ico-l ico-tease" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#arrow-right"></use></g></svg></p>
+    <p>Products for accounting practices, payroll bureaus, and businesses. All sharing a single client record. All powered by Bright AI.</p>
+    
+    <img width="800" height="800" fetchpriority="low" decoding="async" loading="lazy" class="bg-img" src="https://a.storyblok.com/f/292033861736363/800x800/ddacc1e9ce/cardbg-interconnected-circuits.jpg/m/" alt="" aria-hidden="true">
+    </a></div>
+                            </div>
+                        </div>
+                    </details>
+                </li>
+                <li>
+                    <details class="navbar-menu navbar-menu-mega" name="ref-nav-menu">
+                        <summary>Products</summary>
+                        <div class="navbar-menu-panel">
+                            <div class="grid grid-s">
+                                
+                <div class="stack stack-s">
+                    <small class="eyebrow" id="eyebrow-payroll">PAYROLL</small>
+                    <ul role="list" class="stack stack-3xs" aria-labelledby="eyebrow-payroll">
+                        
+    <li>
+        <a href="https://brightsg.com/ie/products/brightpay-bureau">
+            <svg width="24" height="24" class="ico ico-frame-square ico-2xl fg-hue-white bg-hue-or-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#brightsymbol"></use></g></svg>
+            <span class="navbar-item-label">BrightPay for Bureaus<span>Payroll at any scale</span></span>
+        </a>
+    </li>
+    <li>
+        <a href="https://brightsg.com/ie/products/brightpay-sme">
+            <svg width="24" height="24" class="ico ico-frame-square ico-2xl fg-hue-white bg-hue-or-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#brightsymbol"></use></g></svg>
+            <span class="navbar-item-label">BrightPay for Businesses<span>Compliant payroll</span></span>
+        </a>
+    </li>
+    <li>
+        <a href="https://brightsg.com/ie/products/brightexpenses">
+            <svg width="24" height="24" class="ico ico-frame-square ico-2xl fg-hue-white bg-hue-ha-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#brightsymbol"></use></g></svg>
+            <span class="navbar-item-label">BrightExpenses<span>Expense management & ERR compliance</span></span>
+        </a>
+    </li>
+    <li>
+        <a href="https://brightsg.com/ie/products/timekeeper">
+            <svg width="24" height="24" class="ico ico-frame-square ico-2xl fg-hue-white bg-hue-pe-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#timekeeper"></use></g></svg>
+            <span class="navbar-item-label">TimeKeeper<span>Time and attendance tracking</span></span>
+        </a>
+    </li>
+                    </ul>
+                </div>
+                <div class="stack stack-s">
+                    <small class="eyebrow" id="eyebrow-accountant-suite">ACCOUNTANT SUITE</small>
+                    <ul role="list" class="stack stack-3xs" aria-labelledby="eyebrow-accountant-suite">
+                        
+    <li>
+        <a href="https://brightsg.com/ie/products/brightmanager">
+            <svg width="24" height="24" class="ico ico-frame-square ico-2xl fg-hue-white bg-hue-ki-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#brightsymbol"></use></g></svg>
+            <span class="navbar-item-label">BrightManager<span>Comprehensive practice management</span></span>
+        </a>
+    </li>
+    <li>
+        <a href="https://brightsg.com/ie/products/brightpropose">
+            <svg width="24" height="24" class="ico ico-frame-square ico-2xl fg-hue-white bg-hue-ru-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#brightsymbol"></use></g></svg>
+            <span class="navbar-item-label">BrightPropose<span>Branded proposals and LoEs</span></span>
+        </a>
+    </li>
+    <li>
+        <a href="https://brightsg.com/ie/products/brightaccountsproduction">
+            <svg width="24" height="24" class="ico ico-frame-square ico-2xl fg-hue-white bg-hue-vi-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#brightsymbol"></use></g></svg>
+            <span class="navbar-item-label">BrightAccountsProduction<span>Fully compliant financial statements</span></span>
+        </a>
+    </li>
+    <li>
+        <a href="https://brightsg.com/ie/products/brightworkpapers">
+            <svg width="24" height="24" class="ico ico-frame-square ico-2xl fg-hue-white bg-hue-li-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#brightsymbol"></use></g></svg>
+            <span class="navbar-item-label">BrightWorkpapers<span>Workpapers for every engagement</span></span>
+        </a>
+    </li>
+    <li>
+        <a href="https://brightsg.com/ie/products/brightbooks">
+            <svg width="24" height="24" class="ico ico-frame-square ico-2xl fg-hue-white bg-hue-vi-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#brightsymbol"></use></g></svg>
+            <span class="navbar-item-label">BrightBooks<span>Simple bookkeeping and invoicing</span></span>
+        </a>
+    </li>
+    <li>
+        <a href="https://brightsg.com/ie/products/dext">
+            <svg width="24" height="24" class="ico ico-frame-square ico-2xl fg-hue-white bg-hue-pu-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#brightsymbol"></use></g></svg>
+            <span class="navbar-item-label">Dext<span>Pre-accounting data extraction</span></span>
+        </a>
+    </li>
+                    </ul>
+                </div>
+                                <div class="switcher">
+    <a class="navbar-feature navbar-feature-card card-or stack" href="https://brightsg.com/ie/connected-suite">
+    <p class="txt-h2">EXPLORE BRIGHT CONNECTED SUITE 
+
+ <svg width="24" height="24" class="ico ico-l ico-tease" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#arrow-right"></use></g></svg></p>
+    <p>Products for accounting practices, payroll bureaus, and businesses. All sharing a single client record. All powered by Bright AI.</p>
+    
+    <img width="800" height="800" fetchpriority="low" decoding="async" loading="lazy" class="bg-img" src="https://a.storyblok.com/f/292033861736363/800x800/ddacc1e9ce/cardbg-interconnected-circuits.jpg/m/" alt="" aria-hidden="true">
+    </a>
+    <a class="navbar-feature navbar-feature-card card-vi stack" href="https://brightsg.com/ie/ai">
+    <p class="txt-h2">BRIGHT AI EARLY ADOPTER PROGRAMME
+ <svg width="24" height="24" class="ico ico-l ico-tease" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#arrow-right"></use></g></svg></p>
+    <p>Join the Early Adopter Programme to get access to capabilities before general release and help shape the accountant operating system of the future.</p>
+    
+    <img width="800" height="800" fetchpriority="low" decoding="async" loading="lazy" class="bg-img" src="https://a.storyblok.com/f/292033861736363/800x800/e733b12526/cardbg-ai-payroll-expert-analysis.jpg/m/" alt="" aria-hidden="true">
+    </a></div>
+                            </div>
+                        </div>
+                    </details>
+                </li>
+    <li>
+        <a href="https://brightsg.com/ie/ai">
+             Bright AI
+        </a>
+    </li>
+                <li>
+                    <details class="navbar-menu navbar-menu-mega" name="ref-nav-menu">
+                        <summary>Resources & Support</summary>
+                        <div class="navbar-menu-panel">
+                            <div class="grid grid-s">
+                                
+                <div class="stack stack-s">
+                    <small class="eyebrow" id="eyebrow-resources">RESOURCES</small>
+                    <ul role="list" class="stack stack-3xs" aria-labelledby="eyebrow-resources">
+                        
+    <li>
+        <a href="/ie/resources/">
+            <svg width="24" height="24" class="ico ico-frame-square ico-2xl fg-hue-white bg-hue-ki-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#book-2"></use></g></svg>
+            <span class="navbar-item-label">Resource Hub<span>Articles, webinars, guides and case studies in one place</span></span>
+        </a>
+    </li>
+    <li>
+        <a href="/ie/resources/type/webinar/">
+            <svg width="24" height="24" class="ico ico-frame-square ico-2xl fg-hue-white bg-hue-ki-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#device-tv"></use></g></svg>
+            <span class="navbar-item-label">Webinars<span>Now showing on a screen near you</span></span>
+        </a>
+    </li>
+    <li>
+        <a href="/ie/resources/type/blog/">
+            <svg width="24" height="24" class="ico ico-frame-square ico-2xl fg-hue-white bg-hue-ki-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#news"></use></g></svg>
+            <span class="navbar-item-label">Blogs<span>From Industry insights to best practices</span></span>
+        </a>
+    </li>
+    <li>
+        <a href="/ie/resources/type/case-study/">
+            <svg width="24" height="24" class="ico ico-frame-square ico-2xl fg-hue-white bg-hue-ki-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#clipboard-search"></use></g></svg>
+            <span class="navbar-item-label">Case Studies<span>See how Bright improves lives of accountants</span></span>
+        </a>
+    </li>
+    <li>
+        <a href="/ie/resources/type/white-paper/">
+            <svg width="24" height="24" class="ico ico-frame-square ico-2xl fg-hue-white bg-hue-ki-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#route-square"></use></g></svg>
+            <span class="navbar-item-label">Guides & Whitepapers<span>Knowledge and guidance for you to stay ahead</span></span>
+        </a>
+    </li>
+                    </ul>
+                </div>
+                <div class="stack stack-s">
+                    <small class="eyebrow" id="eyebrow-support">SUPPORT</small>
+                    <ul role="list" class="stack stack-3xs" aria-labelledby="eyebrow-support">
+                        
+    <li>
+        <a href="https://brightsg.com/ie/support">
+            <svg width="24" height="24" class="ico ico-frame-square ico-2xl fg-hue-white bg-hue-sb-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#lifebuoy"></use></g></svg>
+            <span class="navbar-item-label">Support Hub<span>Step-by-step guides, FAQs and video help</span></span>
+        </a>
+    </li>
+    <li>
+        <a href="https://brightsg.com/ie/product-login">
+            <svg width="24" height="24" class="ico ico-frame-square ico-2xl fg-hue-white bg-hue-sb-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#login-2"></use></g></svg>
+            <span class="navbar-item-label">Product Login<span>Log in to your Bright products</span></span>
+        </a>
+    </li>
+    <li>
+        <a href="https://status.brightsg.com/">
+            <svg width="24" height="24" class="ico ico-frame-square ico-2xl fg-hue-white bg-hue-sb-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#activity"></use></g></svg>
+            <span class="navbar-item-label">Service Status<span>Live status of Bright products and services</span></span>
+        </a>
+    </li>
+                    </ul>
+                </div>
+                                <div class="switcher">
+    <div class="navbar-feature navbar-feature-card card-sb stack">
+    <a class="stack" href="https://brightsg.com/ie/support"><p class="txt-h2">GET SUPPORT <svg width="24" height="24" class="ico ico-l ico-tease" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#arrow-right"></use></g></svg></p>
+    <p>Our dedicated product support teams are ready to respond to questions or feedback you may have.</p></a>
+    <div class="cluster cluster-3xs"><a class="btn btn-s  btn-pill btn-solid btn-ca-solid" href="https://brightsg.com/ie/support" aria-label="Support Hub">Support Hub</a><a class="btn btn-s  btn-pill btn-solid btn-ws-solid" href="https://brightsg.com/ie/support/brightpay" aria-label="BrightPay">BrightPay</a><a class="btn btn-s  btn-pill btn-solid btn-ws-solid" href="https://brightsg.com/ie/support/brightmanager" aria-label="BrightManager">BrightManager</a><a class="btn btn-s  btn-pill btn-solid btn-ws-solid" href="https://brightsg.com/ie/support/brightaccountsproduction" aria-label="BrightAccountsProduction">BrightAccountsProduction</a><a class="btn btn-s  btn-pill btn-solid btn-ws-solid" href="https://brightsg.com/ie/support/brightpropose" aria-label="BrightPropose">BrightPropose</a><a class="btn btn-s  btn-pill btn-solid btn-ws-solid" href="https://brightsg.com/ie/support/brightbooks" aria-label="BrightBooks">BrightBooks</a><a class="btn btn-s  btn-pill btn-solid btn-ws-solid" href="https://brightsg.com/ie/support/brightworkpapers" aria-label="BrightWorkpapers">BrightWorkpapers</a></div>
+    <img width="800" height="800" fetchpriority="low" decoding="async" loading="lazy" class="bg-img" src="https://a.storyblok.com/f/292033861736363/800x800/53c78a0c40/cardbg-software-support-agents.jpg/m/" alt="" aria-hidden="true">
+    </div>
+    <a class="navbar-feature navbar-feature-card card-pu stack" href="https://brightsg.com/ie/ai">
+    <p class="txt-h2">BRIGHT AI BUILT INTO YOUR PRACTICE <svg width="24" height="24" class="ico ico-l ico-tease" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#arrow-right"></use></g></svg></p>
+    <p>AI built directly into the payroll, tax, accounts production and company secretarial software your practice already relies on.</p>
+    
+    <img width="800" height="800" fetchpriority="low" decoding="async" loading="lazy" class="bg-img" src="https://a.storyblok.com/f/292033861736363/800x800/f4440c09c7/cardbg-ai-chips-specialised-circuit.jpg/m/" alt="" aria-hidden="true">
+    </a></div>
+                            </div>
+                        </div>
+                    </details>
+                </li>
+                    </ul>
+                    <div class="cluster cluster-2xs navbar-cta">
+                        <details class="navbar-menu navbar-menu-lang" name="ref-nav-menu">
+                            <summary aria-label="Select region"><svg width="24" height="24" class="ico ico-2xl" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#flag-ie"></use></g></svg><span class="navbar-menu-lang-label">Ireland</span></summary>
+                            <div class="navbar-menu-panel stack stack-3xs">
+                                <a href="/products/brightmanager" hreflang="en-gb"><svg width="24" height="24" class="ico ico-l" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#flag-gb"></use></g></svg> United Kingdom</a><a href="/ie/products/brightmanager" hreflang="en-ie" aria-current="true"><svg width="24" height="24" class="ico ico-l" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#flag-ie"></use></g></svg> Ireland</a>
+                            </div>
+                        </details>
+                        
+        <details class="navbar-menu navbar-menu-cta" name="ref-nav-menu">
+            <summary class="btn btn-pill" aria-label="Login"><svg width="24" height="24" class="ico ico-xl" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#user-circle"></use></g></svg><span class="cta-label">Login</span></summary>
+            <div class="navbar-menu-panel">
+                <div class="grid grid-xs">
+                    <div class="stack stack-s"><ul role="list" class="stack stack-3xs">
+    <a href="https://id.brightsg.com/login">
+        <svg width="24" height="24" class="ico ico-xl ico-frame ico-frame-square fg-hue-white bg-hue-ha-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#login-2"></use></g></svg>
+        <span class="navbar-item-label">BrightID</span>
+    </a>
+    <a href="https://brightpay.brightsg.com/">
+        <svg width="24" height="24" class="ico ico-xl ico-frame ico-frame-square fg-hue-white bg-hue-or-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#login-2"></use></g></svg>
+        <span class="navbar-item-label">BrightPay</span>
+    </a>
+    <a href="https://manager.brightsg.com/signin">
+        <svg width="24" height="24" class="ico ico-xl ico-frame ico-frame-square fg-hue-white bg-hue-ki-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#login-2"></use></g></svg>
+        <span class="navbar-item-label">BrightManager</span>
+    </a>
+    <a href="https://propose.brightsg.com/">
+        <svg width="24" height="24" class="ico ico-xl ico-frame ico-frame-square fg-hue-white bg-hue-ru-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#login-2"></use></g></svg>
+        <span class="navbar-item-label">BrightPropose</span>
+    </a>
+    <a href="https://brightpay.cloud/account/login">
+        <svg width="24" height="24" class="ico ico-xl ico-frame ico-frame-square fg-hue-white bg-hue-or-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#login-2"></use></g></svg>
+        <span class="navbar-item-label">BrightPay Connect</span>
+    </a>
+    <a href="https://cis.brightpay.com/login">
+        <svg width="24" height="24" class="ico ico-xl ico-frame ico-frame-square fg-hue-white bg-hue-ha-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#login-2"></use></g></svg>
+        <span class="navbar-item-label">BrightCIS</span>
+    </a></ul></div>
+                    <div class="stack stack-s"><ul role="list" class="stack stack-3xs">
+    <a href="https://cosec.brightsg.com/brightcosec.php">
+        <svg width="24" height="24" class="ico ico-xl ico-frame ico-frame-square fg-hue-white bg-hue-pu-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#login-2"></use></g></svg>
+        <span class="navbar-item-label">BrightCoSec</span>
+    </a>
+    <a href="https://ap.surfaccounts.com/login/login.aspx">
+        <svg width="24" height="24" class="ico ico-xl ico-frame ico-frame-square fg-hue-white bg-hue-vi-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#login-2"></use></g></svg>
+        <span class="navbar-item-label">BrightAccountsProduction</span>
+    </a>
+    <a href="https://books.brightsg.com">
+        <svg width="24" height="24" class="ico ico-xl ico-frame ico-frame-square fg-hue-white bg-hue-ki-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#login-2"></use></g></svg>
+        <span class="navbar-item-label">BrightBooks</span>
+    </a>
+    <a href="https://app.dext.com/">
+        <svg width="24" height="24" class="ico ico-xl ico-frame ico-frame-square fg-hue-white bg-hue-ki-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#login-2"></use></g></svg>
+        <span class="navbar-item-label">Dext</span>
+    </a>
+    <a href="https://audit.myworkpapers.co.uk/login">
+        <svg width="24" height="24" class="ico ico-xl ico-frame ico-frame-square fg-hue-white bg-hue-li-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#login-2"></use></g></svg>
+        <span class="navbar-item-label">BrightWorkpapers</span>
+    </a></ul></div>
+                </div>
+            </div>
+        </details><a class="btn btn-solid btn-or-solid btn-pill" href="https://meetings.hubspot.com/holly26/brightmanager-demo-one-to-one"><span class="cta-label">Book a Demo</span></a>
+                    </div>
+                </div>
+            </div>
+            <div class="cluster cluster-2xs navbar-end">
+                <div class="cluster cluster-2xs navbar-cta">
+                    <details class="navbar-menu navbar-menu-lang" name="ref-nav-menu" data-priority="3" data-stages="full,hide">
+                        <summary aria-label="Select region"><svg width="24" height="24" class="ico ico-2xl" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#flag-ie"></use></g></svg></summary>
+                        <div class="navbar-menu-panel stack stack-3xs">
+                            <a href="/products/brightmanager" hreflang="en-gb"><svg width="24" height="24" class="ico ico-l" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#flag-gb"></use></g></svg> United Kingdom</a><a href="/ie/products/brightmanager" hreflang="en-ie" aria-current="true"><svg width="24" height="24" class="ico ico-l" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#flag-ie"></use></g></svg> Ireland</a>
+                        </div>
+                    </details>
+                    
+        <details class="navbar-menu navbar-menu-cta" name="ref-nav-menu" data-priority="2" data-stages="full,icon,hide">
+            <summary class="btn btn-pill" aria-label="Login"><svg width="24" height="24" class="ico ico-xl" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#user-circle"></use></g></svg><span class="cta-label">Login</span></summary>
+            <div class="navbar-menu-panel">
+                <div class="grid grid-xs grid-tight">
+                    <div class="stack stack-s"><ul role="list" class="stack stack-3xs">
+    <a href="https://id.brightsg.com/login">
+        <svg width="24" height="24" class="ico ico-xl ico-frame ico-frame-square fg-hue-white bg-hue-ha-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#login-2"></use></g></svg>
+        <span class="navbar-item-label">BrightID</span>
+    </a>
+    <a href="https://brightpay.brightsg.com/">
+        <svg width="24" height="24" class="ico ico-xl ico-frame ico-frame-square fg-hue-white bg-hue-or-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#login-2"></use></g></svg>
+        <span class="navbar-item-label">BrightPay</span>
+    </a>
+    <a href="https://manager.brightsg.com/signin">
+        <svg width="24" height="24" class="ico ico-xl ico-frame ico-frame-square fg-hue-white bg-hue-ki-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#login-2"></use></g></svg>
+        <span class="navbar-item-label">BrightManager</span>
+    </a>
+    <a href="https://propose.brightsg.com/">
+        <svg width="24" height="24" class="ico ico-xl ico-frame ico-frame-square fg-hue-white bg-hue-ru-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#login-2"></use></g></svg>
+        <span class="navbar-item-label">BrightPropose</span>
+    </a>
+    <a href="https://brightpay.cloud/account/login">
+        <svg width="24" height="24" class="ico ico-xl ico-frame ico-frame-square fg-hue-white bg-hue-or-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#login-2"></use></g></svg>
+        <span class="navbar-item-label">BrightPay Connect</span>
+    </a>
+    <a href="https://cis.brightpay.com/login">
+        <svg width="24" height="24" class="ico ico-xl ico-frame ico-frame-square fg-hue-white bg-hue-ha-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#login-2"></use></g></svg>
+        <span class="navbar-item-label">BrightCIS</span>
+    </a></ul></div>
+                    <div class="stack stack-s"><ul role="list" class="stack stack-3xs">
+    <a href="https://cosec.brightsg.com/brightcosec.php">
+        <svg width="24" height="24" class="ico ico-xl ico-frame ico-frame-square fg-hue-white bg-hue-pu-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#login-2"></use></g></svg>
+        <span class="navbar-item-label">BrightCoSec</span>
+    </a>
+    <a href="https://ap.surfaccounts.com/login/login.aspx">
+        <svg width="24" height="24" class="ico ico-xl ico-frame ico-frame-square fg-hue-white bg-hue-vi-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#login-2"></use></g></svg>
+        <span class="navbar-item-label">BrightAccountsProduction</span>
+    </a>
+    <a href="https://books.brightsg.com">
+        <svg width="24" height="24" class="ico ico-xl ico-frame ico-frame-square fg-hue-white bg-hue-ki-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#login-2"></use></g></svg>
+        <span class="navbar-item-label">BrightBooks</span>
+    </a>
+    <a href="https://app.dext.com/">
+        <svg width="24" height="24" class="ico ico-xl ico-frame ico-frame-square fg-hue-white bg-hue-ki-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#login-2"></use></g></svg>
+        <span class="navbar-item-label">Dext</span>
+    </a>
+    <a href="https://audit.myworkpapers.co.uk/login">
+        <svg width="24" height="24" class="ico ico-xl ico-frame ico-frame-square fg-hue-white bg-hue-li-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#login-2"></use></g></svg>
+        <span class="navbar-item-label">BrightWorkpapers</span>
+    </a></ul></div>
+                </div>
+            </div>
+        </details><a class="btn btn-solid btn-or-solid btn-pill" href="https://meetings.hubspot.com/holly26/brightmanager-demo-one-to-one" data-priority="1" data-stages="full,full,hide"><span class="cta-label">Book a Demo</span></a>
+                </div>
+                <details class="navbar-toggle-wrap">
+                    <summary class="btn navbar-toggle" aria-controls="ref-nav" aria-label="Toggle menu"><svg width="24" height="24" class="ico ico-xl navbar-toggle-icon-menu" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#menu-2"></use></g></svg><svg width="24" height="24" class="ico ico-xl navbar-toggle-icon-close" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#x"></use></g></svg></summary>
+                </details>
+            </div>
+        </div>
+    </nav><main id="main">
+
+<section class="section navbar-hero bg-grad bg-grad-killarney bgfx-parent section-divider bgfx-parent"><div class="bgfx bgfx-signals" aria-hidden="true"></div>
+    <div class="container container-wide">
+        
+    <div class="switcher switcher-wider switcher-middle switcher-xl">
+        <div class="stack self-center"><span class="sec_eyebrow eyebrow">BRIGHTMANAGER</span><h1 class="sec_head txt-clamp txt-h2"><strong>Practice management software for accountants</strong></h1><div class="sec_copy txt-clamp stack self-center"><p>BrightManager gives Irish accounting practices a single view of every client, job and filing deadline – with live Work-in-Progress (WIP) views and capacity to run the whole practice profitably.</p><div class="stack stack-s">
+    <div id="e29EA9A0126" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-xl ico-frame fg-hue-mi-600 bg-hue-mi-75 bg-hue-trans-50" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Track client deadlines</b> - every client deadline in one place, with CRO deadlines pulled in automatically, so nothing slips.</p></div>
+            
+        </div>
+    </div>
+    <div id="eB5150EAFDB" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-xl ico-frame fg-hue-mi-600 bg-hue-mi-75 bg-hue-trans-50" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Work in progress you can finally see</b> - live WIP, capacity and utilisation across the practice.</p></div>
+            
+        </div>
+    </div>
+    <div id="e8758267071" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-xl ico-frame fg-hue-mi-600 bg-hue-mi-75 bg-hue-trans-50" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Billable hours recorded and invoiced on time</b> - no more written-off hours or invoices going out late.</p></div>
+            
+        </div>
+    </div></div></div><div class="cluster cluster-s"><a class="btn btn-pill btn-l  btn-pill btn-solid btn-or-solid" href="https://meetings.hubspot.com/holly26/brightmanager-demo-one-to-one" target="_blank" rel="noopener noreferrer" aria-label="Book a Demo">Book a Demo</a><a class="btn btn-pill btn-l  btn-pill btn-solid btn-sb-solid" href="https://hub.brightsg.com/sign-up?brand=brightmanager" aria-label="Start Free Trial">Start Free Trial</a><a class="cta cta-text cta-text-ico-end" href="tel:+35318352074" aria-label="  Prefer to Talk? Call 01 835 2074"><span class="cta-text-label">  Prefer to Talk? Call 01 835 <span class="cta-text-end">2074<svg class="ico ico-current ico-s ico-tease" aria-hidden="true" color="#0e1b25" data-ver="tb_10" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><g><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></g></svg></span></span></a></div></div>
+        <div class="sec_copy txt-clamp stack self-center">
+    <div id="e3EFC115EBF" class="mgwk mgwk-frame-classic" data-mgwk-effect="hero-panels" aria-hidden="true">
+        <div class="mgwk-stage">
+            <div class="mgwk-plane">
+                <div class="mgwk-layer">
+                    <div class="mgwk-rise">
+                        <div class="mgwk-drift">
+                            <div class="mgwk-lift">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 465">
+  <rect x="44.94" y="44.94" width="217.01" height="217.01" rx="36.9" transform="rotate(45 153.5 153.5)" fill="none" stroke="var(--mgwk-brand-sky)" stroke-width="18.4"/>
+  <rect x="421.55" y="266.55" width="164.40" height="164.40" rx="27.9" transform="rotate(45 503.8 348.8)" fill="none" stroke="var(--mgwk-brand-amber)" stroke-width="14.0"/>
+  <rect x="266.50" y="330.05" width="111.79" height="111.79" rx="19.0" transform="rotate(45 322.4 385.9)" fill="var(--mgwk-invert)" fill-opacity="0.15"/>
+</svg>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mgwk-layer">
+                    <div class="mgwk-rise">
+                        <div class="mgwk-drift">
+                            <div class="mgwk-lift">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 465">
+  <defs>
+    <filter id="mgwk-elev-surface-brightmanager-overview-ie-2-screen" x="-25%" y="-25%" width="150%" height="170%">
+      <feDropShadow dx="0" dy="2"  stdDeviation="1.5" flood-color="var(--mgwk-shadow)" flood-opacity=".05"/>
+      <feDropShadow dx="0" dy="12" stdDeviation="14"  flood-color="var(--mgwk-shadow)" flood-opacity=".08"/>
+    </filter>
+    <linearGradient id="mgwk-surface-brightmanager-overview-ie-2-screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="var(--mgwk-panel)"/>
+      <stop offset="1" stop-color="var(--mgwk-panel-tint)"/>
+    </linearGradient>
+  </defs>
+  <defs><clipPath id="mgwk-bo-clip-brightmanager-overview-ie-2-screen"><rect x="40" y="40" width="540" height="385" rx="12"/></clipPath></defs>
+  <g filter="url(#mgwk-elev-surface-brightmanager-overview-ie-2-screen)">
+    <rect x="40" y="40" width="540" height="385" rx="12" fill="url(#mgwk-surface-brightmanager-overview-ie-2-screen)"/>
+  </g>
+  <g clip-path="url(#mgwk-bo-clip-brightmanager-overview-ie-2-screen)">
+    <g data-mgwk-part="window-chrome" data-mgwk-product="brightmanager" transform="translate(40 40)">
+      <rect width="540" height="40" fill="var(--mgwk-product-brightmanager-tint)"/>
+      <circle cx="28" cy="20" r="4" fill="var(--mgwk-product-brightmanager-mark)"/>
+      <circle cx="44" cy="20" r="4" fill="var(--mgwk-product-brightmanager-mark)"/>
+      <circle cx="60" cy="20" r="4" fill="var(--mgwk-product-brightmanager-mark)"/>
+      <rect x="190" y="12" width="160" height="16" rx="4" fill="var(--mgwk-product-brightmanager-wash)"/>
+    </g>
+    <g data-mgwk-part="top-bar" transform="translate(40 80)">
+      <rect width="540" height="48" fill="var(--mgwk-panel-alt)"/>
+      <line x1="0" y1="47.5" x2="540" y2="47.5" stroke="var(--mgwk-rule)" stroke-width="1"/>
+      <rect x="16" y="16" width="16" height="16" fill="none"/>
+      <circle cx="18" cy="18" r="2" fill="var(--mgwk-bar-strong)"/>
+      <circle cx="24" cy="18" r="2" fill="var(--mgwk-bar-strong)"/>
+      <circle cx="30" cy="18" r="2" fill="var(--mgwk-bar-strong)"/>
+      <circle cx="18" cy="24" r="2" fill="var(--mgwk-bar-strong)"/>
+      <circle cx="24" cy="24" r="2" fill="var(--mgwk-bar-strong)"/>
+      <circle cx="30" cy="24" r="2" fill="var(--mgwk-bar-strong)"/>
+      <circle cx="18" cy="30" r="2" fill="var(--mgwk-bar-strong)"/>
+      <circle cx="24" cy="30" r="2" fill="var(--mgwk-bar-strong)"/>
+      <circle cx="30" cy="30" r="2" fill="var(--mgwk-bar-strong)"/>
+      <rect x="48" y="20" width="56" height="8" rx="2" fill="var(--mgwk-bar-strong)"/>
+      <rect x="120.5" y="8.5" width="213" height="31" rx="6" fill="var(--mgwk-panel)" stroke="var(--mgwk-border)" stroke-width="1"/>
+      <rect x="136" y="20" width="150" height="8" rx="2" fill="var(--mgwk-bar-faint)"/>
+      <rect x="302" y="16" width="16" height="16" fill="none"/>
+      <g transform="translate(302 16)">
+        <circle cx="8" cy="8" r="4.5" fill="none" stroke="var(--mgwk-bar)" stroke-width="2"/>
+        <path d="M11.4 11.4 L15 15" fill="none" stroke="var(--mgwk-bar)" stroke-width="2" stroke-linecap="round"/>
+      </g>
+      <rect x="350" y="16" width="16" height="16" fill="none"/>
+      <g transform="translate(350 16)">
+        <path d="M8 2.5 a4 4 0 0 0 -4 4 v3 l-1.2 1.8 h10.4 l-1.2 -1.8 v-3 a4 4 0 0 0 -4 -4 Z" fill="none" stroke="var(--mgwk-bar-strong)" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M6.3 13 a1.7 1.7 0 0 0 3.4 0" fill="none" stroke="var(--mgwk-bar-strong)" stroke-width="2" stroke-linecap="round"/>
+      </g>
+      <circle id="mgwk-fx-pulse" cx="362" cy="15" r="4" fill="var(--mgwk-cr-700)"/>
+      <rect x="382" y="16" width="16" height="16" rx="4" fill="var(--mgwk-bar-faint)"/>
+      <circle cx="426" cy="24" r="12" fill="var(--mgwk-bar-faint)"/>
+      <line x1="454" y1="12" x2="454" y2="36" stroke="var(--mgwk-border)" stroke-width="1"/>
+      <rect x="470" y="14" width="34" height="8" rx="2" fill="var(--mgwk-bar-faint)"/>
+      <rect x="470" y="26" width="54" height="8" rx="2" fill="var(--mgwk-bar-strong)"/>
+    </g>
+    <rect x="40" y="128" width="540" height="297" fill="var(--mgwk-panel-alt)"/>
+    <rect x="64.5" y="152.5" width="110" height="71" rx="10" fill="var(--mgwk-panel)" stroke="var(--mgwk-border)" stroke-width="1"/>
+    <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="80" y="177.88" font-size="14" font-weight="500" fill="var(--mgwk-bar)" textLength="44.6" lengthAdjust="spacing">Clients</text>
+    <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="80" y="206.24" font-size="20" font-weight="700" fill="var(--mgwk-ink)" textLength="33.5" lengthAdjust="spacing">312</text>
+    <rect x="191.5" y="152.5" width="110" height="71" rx="10" fill="var(--mgwk-panel)" stroke="var(--mgwk-border)" stroke-width="1"/>
+    <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="207" y="177.88" font-size="14" font-weight="500" fill="var(--mgwk-bar)" textLength="34.6" lengthAdjust="spacing">Tasks</text>
+    <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="207" y="206.24" font-size="20" font-weight="700" fill="var(--mgwk-ink)" textLength="23.8" lengthAdjust="spacing">43</text>
+    <rect x="318.5" y="152.5" width="110" height="71" rx="10" fill="var(--mgwk-panel)" stroke="var(--mgwk-border)" stroke-width="1"/>
+    <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="334" y="177.88" font-size="14" font-weight="500" fill="var(--mgwk-bar)" textLength="25.7" lengthAdjust="spacing">WIP</text>
+    <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="334" y="206.24" font-size="20" font-weight="700" fill="var(--mgwk-ink)" textLength="62.8" lengthAdjust="spacing">€48.1k</text>
+    <rect x="445.5" y="152.5" width="110" height="71" rx="10" fill="var(--mgwk-panel)" stroke="var(--mgwk-border)" stroke-width="1"/>
+    <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="461" y="177.88" font-size="14" font-weight="500" fill="var(--mgwk-bar)" textLength="28.3" lengthAdjust="spacing">AML</text>
+    <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="461" y="206.24" font-size="20" font-weight="700" fill="var(--mgwk-ink)" textLength="11" lengthAdjust="spacing">7</text>
+    <rect x="64.5" y="240.5" width="491" height="159" rx="12" fill="var(--mgwk-panel)" stroke="var(--mgwk-border)" stroke-width="1"/>
+    <g data-mgwk-part="table" data-mgwk-width="460" transform="translate(80 256)"
+       data-mgwk-columns='[{"label": "Client", "w": 38.4}, {"label": "Latest task", "w": 67.6}, {"label": "AML", "w": 28.3}, {"label": "Deadline", "w": 57.3}]'
+       data-mgwk-rows='[[{"t": "Burren Stone", "w": 84.4}, {"t": "Records sent", "w": 83.3, "chip": "accent-wash", "fill": "sb-700"}, {"t": "Pass", "w": 28.2, "chip": "pe-60", "fill": "pe-600"}, {"t": "2 days", "w": 40.8, "chip": "cr-60", "fill": "cr-700"}], [{"t": "Delaney Consulting", "w": 126.9}, {"t": "Pending LoE", "w": 80.3, "chip": "accent-wash", "fill": "sb-700"}, {"t": "Pending", "w": 53.1, "chip": "warm-wash", "fill": "or-700"}, {"t": "34 days", "w": 49.2, "chip": "pe-60", "fill": "pe-600"}], [{"t": "Kinsale Trading", "w": 97.7}, {"t": "Awaiting review", "w": 102.4, "chip": "accent-wash", "fill": "sb-700"}, {"t": "Pass", "w": 28.2, "chip": "pe-60", "fill": "pe-600"}, {"t": "9 days", "w": 41.1, "chip": "warm-wash", "fill": "or-700"}]]'>
+      <rect width="460" height="32" rx="6" fill="var(--mgwk-panel-alt)"/>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="16" y="20.94" font-size="14" font-weight="500" fill="var(--mgwk-ink)" textLength="38.4" lengthAdjust="spacing">Client</text>
+      <g transform="translate(58.4 8)"><path d="M8 3.5 L11.5 7 L4.5 7 Z" fill="var(--mgwk-bar)"/><path d="M8 12.5 L4.5 9 L11.5 9 Z" fill="var(--mgwk-bar)"/></g>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="185.8" y="20.94" font-size="14" font-weight="500" fill="var(--mgwk-ink)" textLength="67.6" lengthAdjust="spacing">Latest task</text>
+      <g transform="translate(257.4 8)"><path d="M8 3.5 L11.5 7 L4.5 7 Z" fill="var(--mgwk-bar)"/><path d="M8 12.5 L4.5 9 L11.5 9 Z" fill="var(--mgwk-bar)"/></g>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="306.3" y="20.94" font-size="14" font-weight="500" fill="var(--mgwk-ink)" textLength="28.3" lengthAdjust="spacing">AML</text>
+      <g transform="translate(338.6 8)"><path d="M8 3.5 L11.5 7 L4.5 7 Z" fill="var(--mgwk-bar)"/><path d="M8 12.5 L4.5 9 L11.5 9 Z" fill="var(--mgwk-bar)"/></g>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="366.7" y="20.94" font-size="14" font-weight="500" fill="var(--mgwk-ink)" textLength="57.3" lengthAdjust="spacing">Deadline</text>
+      <g transform="translate(428 8)"><path d="M8 3.5 L11.5 7 L4.5 7 Z" fill="var(--mgwk-bar)"/><path d="M8 12.5 L4.5 9 L11.5 9 Z" fill="var(--mgwk-bar)"/></g>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="16" y="52.94" font-size="14" font-weight="500" fill="var(--mgwk-bar-strong)" textLength="84.4" lengthAdjust="spacing">Burren Stone</text>
+      <rect x="174.1" y="36" width="99.3" height="24" rx="6" fill="var(--mgwk-accent-wash)"/>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="182.1" y="52.94" font-size="14" font-weight="500" fill="var(--mgwk-sb-700)" textLength="83.3" lengthAdjust="spacing">Records sent</text>
+      <rect x="310.4" y="36" width="44.2" height="24" rx="6" fill="var(--mgwk-pe-60)"/>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="318.4" y="52.94" font-size="14" font-weight="500" fill="var(--mgwk-pe-600)" textLength="28.2" lengthAdjust="spacing">Pass</text>
+      <rect x="387.2" y="36" width="56.8" height="24" rx="6" fill="var(--mgwk-cr-60)"/>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="395.2" y="52.94" font-size="14" font-weight="500" fill="var(--mgwk-cr-700)" textLength="40.8" lengthAdjust="spacing">2 days</text>
+      <line x1="0" y1="64" x2="460" y2="64" stroke="var(--mgwk-rule)" stroke-width="1"/>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="16" y="84.94" font-size="14" font-weight="500" fill="var(--mgwk-bar-strong)" textLength="126.9" lengthAdjust="spacing">Delaney Consulting</text>
+      <rect x="177.1" y="68" width="96.3" height="24" rx="6" fill="var(--mgwk-accent-wash)"/>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="185.1" y="84.94" font-size="14" font-weight="500" fill="var(--mgwk-sb-700)" textLength="80.3" lengthAdjust="spacing">Pending LoE</text>
+      <rect x="285.5" y="68" width="69.1" height="24" rx="6" fill="var(--mgwk-warm-wash)"/>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="293.5" y="84.94" font-size="14" font-weight="500" fill="var(--mgwk-or-700)" textLength="53.1" lengthAdjust="spacing">Pending</text>
+      <rect x="378.8" y="68" width="65.2" height="24" rx="6" fill="var(--mgwk-pe-60)"/>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="386.8" y="84.94" font-size="14" font-weight="500" fill="var(--mgwk-pe-600)" textLength="49.2" lengthAdjust="spacing">34 days</text>
+      <line x1="0" y1="96" x2="460" y2="96" stroke="var(--mgwk-rule)" stroke-width="1"/>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="16" y="116.94" font-size="14" font-weight="500" fill="var(--mgwk-bar-strong)" textLength="97.7" lengthAdjust="spacing">Kinsale Trading</text>
+      <rect x="155" y="100" width="118.4" height="24" rx="6" fill="var(--mgwk-accent-wash)"/>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="163" y="116.94" font-size="14" font-weight="500" fill="var(--mgwk-sb-700)" textLength="102.4" lengthAdjust="spacing">Awaiting review</text>
+      <rect x="310.4" y="100" width="44.2" height="24" rx="6" fill="var(--mgwk-pe-60)"/>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="318.4" y="116.94" font-size="14" font-weight="500" fill="var(--mgwk-pe-600)" textLength="28.2" lengthAdjust="spacing">Pass</text>
+      <rect x="386.9" y="100" width="57.1" height="24" rx="6" fill="var(--mgwk-warm-wash)"/>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="394.9" y="116.94" font-size="14" font-weight="500" fill="var(--mgwk-or-700)" textLength="41.1" lengthAdjust="spacing">9 days</text>
+    </g>
+  </g>
+</svg>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mgwk-layer">
+                    <div class="mgwk-rise">
+                        <div class="mgwk-drift">
+                            <div class="mgwk-lift">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 465">
+  <defs>
+    <filter id="mgwk-elev-float-brightmanager-overview-ie-3-aml" x="-30%" y="-40%" width="160%" height="200%">
+      <feDropShadow dx="0" dy="2"  stdDeviation="2"  flood-color="var(--mgwk-shadow)" flood-opacity=".08"/>
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="var(--mgwk-shadow)" flood-opacity=".12"/>
+    </filter>
+  </defs>
+  <defs><clipPath id="mgwk-aml-card-brightmanager-overview-ie-3-aml"><rect x="16" y="217" width="280" height="232" rx="12"/></clipPath></defs>
+  <g filter="url(#mgwk-elev-float-brightmanager-overview-ie-3-aml)">
+    <rect x="16" y="217" width="280" height="232" rx="12" fill="var(--mgwk-panel)"/>
+  </g>
+  <g clip-path="url(#mgwk-aml-card-brightmanager-overview-ie-3-aml)">
+    <rect x="16" y="217" width="280" height="40" fill="var(--mgwk-product-brightmanager-tint)"/>
+    <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="32" y="241.942" font-size="14" font-weight="500" fill="var(--mgwk-ink)" textLength="170.2" lengthAdjust="spacing">AML Check — T. Fitzgerald</text>
+    <rect x="32" y="273" width="248" height="32" rx="6" fill="var(--mgwk-panel-alt)"/>
+    <g transform="translate(48 281)">
+      <circle cx="8" cy="8" r="8" fill="var(--mgwk-pe-60)"/>
+      <path d="M4.5 8.2 L7 10.7 L11.5 5.7" fill="none" stroke="var(--mgwk-pe-600)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="72" y="293.942" font-size="14" font-weight="500" fill="var(--mgwk-bar-strong)" textLength="116" lengthAdjust="spacing">Identity &amp; Address</text>
+    <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="219.6" y="293.942" font-size="14" font-weight="500" fill="var(--mgwk-pe-600)" textLength="44.4" lengthAdjust="spacing">Passed</text>
+    <rect x="32" y="313" width="248" height="32" rx="6" fill="var(--mgwk-panel-alt)"/>
+    <g transform="translate(48 321)">
+      <circle cx="8" cy="8" r="8" fill="var(--mgwk-pe-60)"/>
+      <path d="M4.5 8.2 L7 10.7 L11.5 5.7" fill="none" stroke="var(--mgwk-pe-600)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="72" y="333.942" font-size="14" font-weight="500" fill="var(--mgwk-bar-strong)" textLength="72.6" lengthAdjust="spacing">Judgments</text>
+    <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="229.8" y="333.942" font-size="14" font-weight="500" fill="var(--mgwk-pe-600)" textLength="34.2" lengthAdjust="spacing">Clear</text>
+    <rect x="32" y="353" width="248" height="32" rx="6" fill="var(--mgwk-panel-alt)"/>
+    <g transform="translate(48 361)">
+      <circle cx="8" cy="8" r="8" fill="var(--mgwk-pe-60)"/>
+      <path d="M4.5 8.2 L7 10.7 L11.5 5.7" fill="none" stroke="var(--mgwk-pe-600)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="72" y="373.942" font-size="14" font-weight="500" fill="var(--mgwk-bar-strong)" textLength="73.7" lengthAdjust="spacing">Bankruptcy</text>
+    <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="229.8" y="373.942" font-size="14" font-weight="500" fill="var(--mgwk-pe-600)" textLength="34.2" lengthAdjust="spacing">Clear</text>
+    <rect x="32" y="401" width="248" height="32" rx="6" fill="var(--mgwk-pe-60)"/>
+    <g transform="translate(48 409)">
+      <circle cx="8" cy="8" r="8" fill="var(--mgwk-pe-60)"/>
+      <path d="M4.5 8.2 L7 10.7 L11.5 5.7" fill="none" stroke="var(--mgwk-pe-600)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="72" y="421.942" font-size="14" font-weight="500" fill="var(--mgwk-pe-600)" textLength="162.1" lengthAdjust="spacing">Overall: PASS — PDF filed</text>
+  </g>
+</svg>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    </div>
+    </div>
+</section><section id="e8D33D15C0B" class="section bg-grad bg-grad-wildsand bgfx-parent section-divider">
+    <div class="bgfx bgfx-squircles" aria-hidden="true"></div>
+    <div class="container container-wide">
+        <div class="stack stack-m">
+            <div class="stack stack-m txt-center"><span class="sec_eyebrow eyebrow">ACCOUNTING MANAGEMENT SYSTEM</span><h2 class="sec_head txt-clamp txt-h2"><strong>How BrightManager works</strong></h2><div class="sec_copy txt-clamp stack"><p>BrightManager runs the entire practice workflow in one system, from the moment a prospect arrives to the moment a job is invoiced and closed.</p></div></div><div class="grid grid-m">
+        <article class="sub_card subgrid-rows-3 content-card card-light card-ki">
+            <header class="card-icon-header flex-row txt-left"><img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/layout-dashboard.svg" class="ico  ico-3xl ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"></header>
+            <div class="stack txt-left"><p>One client record holds contacts, deadlines, compliance status and service history. Everything on every client, in one place.</p></div>
+            
+            
+        </article>
+        <article class="sub_card subgrid-rows-3 content-card card-light card-ki">
+            <header class="card-icon-header flex-row txt-left"><img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/automation.svg" class="ico  ico-3xl ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"></header>
+            <div class="stack txt-left"><p>Job creation, task assignment and workflow tracking run automatically from client deadlines. Practice management work moves itself, with progress visible at every stage.</p></div>
+            
+            
+        </article>
+        <article class="sub_card subgrid-rows-3 content-card card-light card-ki">
+            <header class="card-icon-header flex-row txt-left"><img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/report-analytics.svg" class="ico  ico-3xl ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"></header>
+            <div class="stack txt-left"><p>WIP, time recording, invoicing and write-off reporting sit in one view. See whether each client and each job is making money.</p></div>
+            
+            
+        </article></div>
+        </div>
+    </div>
+</section><section id="e4DD853A676" class="section bg-grad bg-grad-wildsand section-divider">
+    
+    <div class="container container-wide">
+        <div class="stack stack-m">
+            <div class="stack stack-m txt-center"><span class="sec_eyebrow eyebrow">WHAT PRACTICES SAY</span><h2 class="sec_head txt-clamp txt-h2"><strong>Trusted by practices across Ireland and UK.</strong></h2></div><div class="slider slider-rows-3 slider-loop slider-auto slider-min-m slider-dots-center" data-autoplay="6000"><div class="slider-viewport">
+        <article class="sub_card_quote sub_card subgrid-rows-3 content-card card-light card-ki slider-slide">
+            
+            <div class="card-quote-body stack stack-xs"><div class="stack txt-left"><p>BrightManager has handled so much of my administration and enables me to focus on giving clients the service they deserve.</p></div></div>
+            <footer class="card-icon-header card-quote-person txt-left"><div class="card-head-wrap stack stack-3xs"><p class="txt-h5">Adam Clegg</p><p><small>Swift Accountancy</small></p></div></footer>
+            
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="card-quote-mark-1" aria-hidden="true"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M9 5a2 2 0 0 1 2 2v6c0 3.13 -1.65 5.193 -4.757 5.97a1 1 0 1 1 -.486 -1.94c2.227 -.557 3.243 -1.827 3.243 -4.03v-1h-3a2 2 0 0 1 -1.995 -1.85l-.005 -.15v-3a2 2 0 0 1 2 -2z" /><path d="M18 5a2 2 0 0 1 2 2v6c0 3.13 -1.65 5.193 -4.757 5.97a1 1 0 1 1 -.486 -1.94c2.227 -.557 3.243 -1.827 3.243 -4.03v-1h-3a2 2 0 0 1 -1.995 -1.85l-.005 -.15v-3a2 2 0 0 1 2 -2z" /></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="card-quote-mark-2" aria-hidden="true"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M9 5a2 2 0 0 1 2 2v6c0 3.13 -1.65 5.193 -4.757 5.97a1 1 0 1 1 -.486 -1.94c2.227 -.557 3.243 -1.827 3.243 -4.03v-1h-3a2 2 0 0 1 -1.995 -1.85l-.005 -.15v-3a2 2 0 0 1 2 -2z" /><path d="M18 5a2 2 0 0 1 2 2v6c0 3.13 -1.65 5.193 -4.757 5.97a1 1 0 1 1 -.486 -1.94c2.227 -.557 3.243 -1.827 3.243 -4.03v-1h-3a2 2 0 0 1 -1.995 -1.85l-.005 -.15v-3a2 2 0 0 1 2 -2z" /></svg>
+        </article>
+        <article class="sub_card_quote sub_card subgrid-rows-3 content-card card-light card-ki slider-slide">
+            
+            <div class="card-quote-body stack stack-xs"><div class="stack txt-left"><p>Without BrightManager, there’s no way we would’ve taken on the amount of people we have and probably would’ve ended up saying no to new prospects</p></div></div>
+            <footer class="card-icon-header card-quote-person txt-left"><div class="card-head-wrap stack stack-3xs"><p class="txt-h5">Will Sterling</p><p><small>Sterling Accounting Solutions (SAS)</small></p></div></footer>
+            
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="card-quote-mark-1" aria-hidden="true"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M9 5a2 2 0 0 1 2 2v6c0 3.13 -1.65 5.193 -4.757 5.97a1 1 0 1 1 -.486 -1.94c2.227 -.557 3.243 -1.827 3.243 -4.03v-1h-3a2 2 0 0 1 -1.995 -1.85l-.005 -.15v-3a2 2 0 0 1 2 -2z" /><path d="M18 5a2 2 0 0 1 2 2v6c0 3.13 -1.65 5.193 -4.757 5.97a1 1 0 1 1 -.486 -1.94c2.227 -.557 3.243 -1.827 3.243 -4.03v-1h-3a2 2 0 0 1 -1.995 -1.85l-.005 -.15v-3a2 2 0 0 1 2 -2z" /></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="card-quote-mark-2" aria-hidden="true"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M9 5a2 2 0 0 1 2 2v6c0 3.13 -1.65 5.193 -4.757 5.97a1 1 0 1 1 -.486 -1.94c2.227 -.557 3.243 -1.827 3.243 -4.03v-1h-3a2 2 0 0 1 -1.995 -1.85l-.005 -.15v-3a2 2 0 0 1 2 -2z" /><path d="M18 5a2 2 0 0 1 2 2v6c0 3.13 -1.65 5.193 -4.757 5.97a1 1 0 1 1 -.486 -1.94c2.227 -.557 3.243 -1.827 3.243 -4.03v-1h-3a2 2 0 0 1 -1.995 -1.85l-.005 -.15v-3a2 2 0 0 1 2 -2z" /></svg>
+        </article>
+        <article class="sub_card_quote sub_card subgrid-rows-3 content-card card-light card-ki slider-slide">
+            
+            <div class="card-quote-body stack stack-xs"><div class="stack txt-left"><p>Since switching to BrightManager, I now have a sense of comfort in knowing that all client details, tasks and documents are in one place, which is easily accessible.</p></div></div>
+            <footer class="card-icon-header card-quote-person txt-left"><div class="card-head-wrap stack stack-3xs"><p class="txt-h5">Hannah Jeffery</p><p><small>HJ Accounts Management</small></p></div></footer>
+            
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="card-quote-mark-1" aria-hidden="true"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M9 5a2 2 0 0 1 2 2v6c0 3.13 -1.65 5.193 -4.757 5.97a1 1 0 1 1 -.486 -1.94c2.227 -.557 3.243 -1.827 3.243 -4.03v-1h-3a2 2 0 0 1 -1.995 -1.85l-.005 -.15v-3a2 2 0 0 1 2 -2z" /><path d="M18 5a2 2 0 0 1 2 2v6c0 3.13 -1.65 5.193 -4.757 5.97a1 1 0 1 1 -.486 -1.94c2.227 -.557 3.243 -1.827 3.243 -4.03v-1h-3a2 2 0 0 1 -1.995 -1.85l-.005 -.15v-3a2 2 0 0 1 2 -2z" /></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="card-quote-mark-2" aria-hidden="true"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M9 5a2 2 0 0 1 2 2v6c0 3.13 -1.65 5.193 -4.757 5.97a1 1 0 1 1 -.486 -1.94c2.227 -.557 3.243 -1.827 3.243 -4.03v-1h-3a2 2 0 0 1 -1.995 -1.85l-.005 -.15v-3a2 2 0 0 1 2 -2z" /><path d="M18 5a2 2 0 0 1 2 2v6c0 3.13 -1.65 5.193 -4.757 5.97a1 1 0 1 1 -.486 -1.94c2.227 -.557 3.243 -1.827 3.243 -4.03v-1h-3a2 2 0 0 1 -1.995 -1.85l-.005 -.15v-3a2 2 0 0 1 2 -2z" /></svg>
+        </article>
+        <article class="sub_card_quote sub_card subgrid-rows-3 content-card card-light card-ki slider-slide">
+            
+            <div class="card-quote-body stack stack-xs"><div class="stack txt-left"><p>The support is fantastic - lots of short how-to videos and if all else fails, they always answer the phone and sort out any queries straight away. A fab company to work with.</p></div></div>
+            <footer class="card-icon-header card-quote-person txt-left"><div class="card-head-wrap stack stack-3xs"><p class="txt-h5">Caroline Hinde</p><p><small>Caroline Hinde Accountancy</small></p></div></footer>
+            
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="card-quote-mark-1" aria-hidden="true"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M9 5a2 2 0 0 1 2 2v6c0 3.13 -1.65 5.193 -4.757 5.97a1 1 0 1 1 -.486 -1.94c2.227 -.557 3.243 -1.827 3.243 -4.03v-1h-3a2 2 0 0 1 -1.995 -1.85l-.005 -.15v-3a2 2 0 0 1 2 -2z" /><path d="M18 5a2 2 0 0 1 2 2v6c0 3.13 -1.65 5.193 -4.757 5.97a1 1 0 1 1 -.486 -1.94c2.227 -.557 3.243 -1.827 3.243 -4.03v-1h-3a2 2 0 0 1 -1.995 -1.85l-.005 -.15v-3a2 2 0 0 1 2 -2z" /></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="card-quote-mark-2" aria-hidden="true"><path stroke="none" d="M0 0h24v24H0z" fill="none" /><path d="M9 5a2 2 0 0 1 2 2v6c0 3.13 -1.65 5.193 -4.757 5.97a1 1 0 1 1 -.486 -1.94c2.227 -.557 3.243 -1.827 3.243 -4.03v-1h-3a2 2 0 0 1 -1.995 -1.85l-.005 -.15v-3a2 2 0 0 1 2 -2z" /><path d="M18 5a2 2 0 0 1 2 2v6c0 3.13 -1.65 5.193 -4.757 5.97a1 1 0 1 1 -.486 -1.94c2.227 -.557 3.243 -1.827 3.243 -4.03v-1h-3a2 2 0 0 1 -1.995 -1.85l-.005 -.15v-3a2 2 0 0 1 2 -2z" /></svg>
+        </article></div></div>
+        </div>
+    </div>
+</section>
+<section id="eE90BCF677A" class="section bg-grad bg-grad-killarney bg-grad-killarney-soft bgfx-parent"><div class="bgfx bgfx-squircles" aria-hidden="true"></div>
+  <div class="container container-wide">
+    
+    <div class="stack stack-l">
+        <div class="stack stack-m txt-left"><span class="sec_eyebrow eyebrow">BETTER TOGETHER</span><h2 class="sec_head txt-clamp txt-h2"><strong>BrightManager integrates the practice workflow</strong></h2></div>
+        <div class="switcher switcher-wider switcher-top switcher-xl">
+            <div class="stack self-start"><div class="sec_copy txt-clamp stack self-start"><p>BrightManager integrates with Bright&#039;s practice software suite to extend value for accountants in practice.</p><p><b>BrightPropose (sold separately).</b> Client proposals built, sent, and won through BrightPropose are integrated with BrightManager. When the client signs the proposal and letter of engagement, the data flows straight back: the prospect becomes a live client, agreed services switch on, tasks are generated, and the signed LoE is filed to the client’s timeline.</p><div class="cluster cluster-2xs"><a class="cta cta-text cta-text-ico-end" href="/ie/connected-suite" aria-label="Explore the Connected Suite"><span class="cta-text-label">Explore the Connected <span class="cta-text-end">Suite<svg class="ico ico-current ico-s ico-tease" aria-hidden="true" color="#0e1b25" data-ver="tb_10" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><g><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></g></svg></span></span></a></div></div></div>
+            <div class="sec_copy txt-clamp stack self-start"><ol class="flow"><li class="flow-step"><div class="flow-node"><span class="flow-tile card-light card-ki"><svg class="ico ico-current ico-flow" aria-hidden="true" color="#0e1b25" data-ver="br_10" xmlns="http://www.w3.org/2000/svg" viewBox="0.1 -1.32 28.8 28.8" width="24" height="24" fill="none"><g fill="currentColor"><path d="M6.93 20.76a.84.84 0 0 0 1.26.73l4.06-2.35V1.08L6.93 4.16z" /><path fill-opacity=".7" d="M7.35 21.9c.26.15.58.15.84 0l9.04-5.22 4.07 2.35c.25.15.41.42.42.72 0 .3-.16.58-.42.73l-7.79 4.49a.8.8 0 0 1-.84 0z" /><path fill-opacity=".5" d="m14.92 14.93 6.74 3.89c.26.15.42.42.42.72V13.4c0-.3-.16-.58-.42-.73l-6.74-3.89z" /></g></svg></span><div class="flow-text"><p class="flow-name">BrightManager prospect</p></div></div></li><li class="flow-step"><div class="flow-link"><span class="flow-rail" aria-hidden="true"><span class="flow-pulse"></span></span></div><div class="flow-node"><span class="flow-tile card-light card-ru"><svg class="ico ico-current ico-flow" aria-hidden="true" color="#0e1b25" data-ver="br_10" xmlns="http://www.w3.org/2000/svg" viewBox="0.1 -1.32 28.8 28.8" width="24" height="24" fill="none"><g fill="currentColor"><path d="M6.93 20.76a.84.84 0 0 0 1.26.73l4.06-2.35V1.08L6.93 4.16z" /><path fill-opacity=".7" d="M7.35 21.9c.26.15.58.15.84 0l9.04-5.22 4.07 2.35c.25.15.41.42.42.72 0 .3-.16.58-.42.73l-7.79 4.49a.8.8 0 0 1-.84 0z" /><path fill-opacity=".5" d="m14.92 14.93 6.74 3.89c.26.15.42.42.42.72V13.4c0-.3-.16-.58-.42-.73l-6.74-3.89z" /></g></svg></span><div class="flow-text"><p class="flow-name">BrightPropose</p></div></div></li><li class="flow-step"><div class="flow-link"><span class="flow-rail" aria-hidden="true"><span class="flow-pulse"></span></span><span class="flow-via"><svg class="ico ico-current ico-2xl" aria-hidden="true" color="#0e1b25" data-ver="tb_10" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><g><path d="M12 5l0 14" /><path d="M16 15l-4 4" /><path d="M8 15l4 4" /></g></svg>Signed LoE</span></div><div class="flow-node"><span class="flow-tile card-light card-ki"><svg class="ico ico-current ico-flow" aria-hidden="true" color="#0e1b25" data-ver="br_10" xmlns="http://www.w3.org/2000/svg" viewBox="0.1 -1.32 28.8 28.8" width="24" height="24" fill="none"><g fill="currentColor"><path d="M6.93 20.76a.84.84 0 0 0 1.26.73l4.06-2.35V1.08L6.93 4.16z" /><path fill-opacity=".7" d="M7.35 21.9c.26.15.58.15.84 0l9.04-5.22 4.07 2.35c.25.15.41.42.42.72 0 .3-.16.58-.42.73l-7.79 4.49a.8.8 0 0 1-.84 0z" /><path fill-opacity=".5" d="m14.92 14.93 6.74 3.89c.26.15.42.42.42.72V13.4c0-.3-.16-.58-.42-.73l-6.74-3.89z" /></g></svg></span><div class="flow-text"><p class="flow-name">BrightManager client, live</p></div></div></li></ol></div>
+        </div>
+    </div>
+  </div>
+</section>
+<section id="eB0B79FC297" class="section bg-grad bg-grad-wildsand">
+  <div class="container container-wide">
+    
+    <div class="stack stack-l">
+        <div class="stack stack-m txt-left"><span class="sec_eyebrow eyebrow">GO DEEPER</span><h2 class="sec_head txt-clamp txt-h2"><strong>Everything BrightManager does, in detail.</strong></h2></div>
+        <div class="switcher switcher-wider switcher-top switcher-xl">
+            <div class="stack self-start"><div class="sec_copy txt-clamp stack self-start">
+    <div id="e854F9DE439" class="mgwk mgwk-frame-classic" data-mgwk-effect="depth" aria-hidden="true">
+        <div class="mgwk-stage">
+            <div class="mgwk-plane">
+                <div class="mgwk-layer">
+                    <div class="mgwk-rise">
+                        <div class="mgwk-drift">
+                            <div class="mgwk-lift">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 465">
+  <rect x="44.94" y="44.94" width="217.01" height="217.01" rx="36.9" transform="rotate(45 153.5 153.5)" fill="none" stroke="var(--mgwk-brand-sky)" stroke-width="18.4"/>
+  <rect x="421.55" y="266.55" width="164.40" height="164.40" rx="27.9" transform="rotate(45 503.8 348.8)" fill="none" stroke="var(--mgwk-brand-amber)" stroke-width="14.0"/>
+  <rect x="266.50" y="330.05" width="111.79" height="111.79" rx="19.0" transform="rotate(45 322.4 385.9)" fill="var(--mgwk-invert)" fill-opacity="0.15"/>
+</svg>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mgwk-layer">
+                    <div class="mgwk-rise">
+                        <div class="mgwk-drift">
+                            <div class="mgwk-lift">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 465">
+  <defs>
+    <filter id="mgwk-elev-surface-manager-productivity-ie-2-screen" x="-25%" y="-25%" width="150%" height="170%">
+      <feDropShadow dx="0" dy="2"  stdDeviation="1.5" flood-color="var(--mgwk-shadow)" flood-opacity=".05"/>
+      <feDropShadow dx="0" dy="12" stdDeviation="14"  flood-color="var(--mgwk-shadow)" flood-opacity=".08"/>
+    </filter>
+    <linearGradient id="mgwk-surface-manager-productivity-ie-2-screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="var(--mgwk-panel)"/>
+      <stop offset="1" stop-color="var(--mgwk-panel-tint)"/>
+    </linearGradient>
+  </defs>
+  <defs><clipPath id="mgwk-bm-clip-manager-productivity-ie-2-screen"><rect x="40" y="40" width="540" height="385" rx="12"/></clipPath></defs>
+  <g filter="url(#mgwk-elev-surface-manager-productivity-ie-2-screen)">
+    <rect x="40" y="40" width="540" height="385" rx="12" fill="url(#mgwk-surface-manager-productivity-ie-2-screen)"/>
+  </g>
+  <g clip-path="url(#mgwk-bm-clip-manager-productivity-ie-2-screen)">
+    <g data-mgwk-part="window-chrome" data-mgwk-product="brightmanager" transform="translate(40 40)">
+      <rect width="540" height="40" fill="var(--mgwk-product-brightmanager-tint)"/>
+      <circle cx="28" cy="20" r="4" fill="var(--mgwk-product-brightmanager-mark)"/>
+      <circle cx="44" cy="20" r="4" fill="var(--mgwk-product-brightmanager-mark)"/>
+      <circle cx="60" cy="20" r="4" fill="var(--mgwk-product-brightmanager-mark)"/>
+      <rect x="190" y="12" width="160" height="16" rx="4" fill="var(--mgwk-product-brightmanager-wash)"/>
+    </g>
+    <g data-mgwk-part="top-bar" transform="translate(40 80)">
+      <rect width="540" height="48" fill="var(--mgwk-panel-alt)"/>
+      <line x1="0" y1="47.5" x2="540" y2="47.5" stroke="var(--mgwk-rule)" stroke-width="1"/>
+      <rect x="16" y="16" width="16" height="16" fill="none"/>
+      <circle cx="18" cy="18" r="2" fill="var(--mgwk-bar-strong)"/>
+      <circle cx="24" cy="18" r="2" fill="var(--mgwk-bar-strong)"/>
+      <circle cx="30" cy="18" r="2" fill="var(--mgwk-bar-strong)"/>
+      <circle cx="18" cy="24" r="2" fill="var(--mgwk-bar-strong)"/>
+      <circle cx="24" cy="24" r="2" fill="var(--mgwk-bar-strong)"/>
+      <circle cx="30" cy="24" r="2" fill="var(--mgwk-bar-strong)"/>
+      <circle cx="18" cy="30" r="2" fill="var(--mgwk-bar-strong)"/>
+      <circle cx="24" cy="30" r="2" fill="var(--mgwk-bar-strong)"/>
+      <circle cx="30" cy="30" r="2" fill="var(--mgwk-bar-strong)"/>
+      <rect x="48" y="20" width="56" height="8" rx="2" fill="var(--mgwk-bar-strong)"/>
+      <rect x="120.5" y="8.5" width="213" height="31" rx="6" fill="var(--mgwk-panel)" stroke="var(--mgwk-border)" stroke-width="1"/>
+      <rect x="136" y="20" width="150" height="8" rx="2" fill="var(--mgwk-bar-faint)"/>
+      <rect x="302" y="16" width="16" height="16" fill="none"/>
+      <g transform="translate(302 16)">
+        <circle cx="8" cy="8" r="4.5" fill="none" stroke="var(--mgwk-bar)" stroke-width="2"/>
+        <path d="M11.4 11.4 L15 15" fill="none" stroke="var(--mgwk-bar)" stroke-width="2" stroke-linecap="round"/>
+      </g>
+      <rect x="350" y="16" width="16" height="16" fill="none"/>
+      <g transform="translate(350 16)">
+        <path d="M8 2.5 a4 4 0 0 0 -4 4 v3 l-1.2 1.8 h10.4 l-1.2 -1.8 v-3 a4 4 0 0 0 -4 -4 Z" fill="none" stroke="var(--mgwk-bar-strong)" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M6.3 13 a1.7 1.7 0 0 0 3.4 0" fill="none" stroke="var(--mgwk-bar-strong)" stroke-width="2" stroke-linecap="round"/>
+      </g>
+      <circle id="mgwk-fx-pulse" cx="362" cy="15" r="4" fill="var(--mgwk-cr-700)"/>
+      <rect x="382" y="16" width="16" height="16" rx="4" fill="var(--mgwk-bar-faint)"/>
+      <circle cx="426" cy="24" r="12" fill="var(--mgwk-bar-faint)"/>
+      <line x1="454" y1="12" x2="454" y2="36" stroke="var(--mgwk-border)" stroke-width="1"/>
+      <rect x="470" y="14" width="34" height="8" rx="2" fill="var(--mgwk-bar-faint)"/>
+      <rect x="470" y="26" width="54" height="8" rx="2" fill="var(--mgwk-bar-strong)"/>
+    </g>
+    <rect x="40" y="128" width="136" height="297" fill="var(--mgwk-panel)"/>
+    <line x1="175.5" y1="128" x2="175.5" y2="425" stroke="var(--mgwk-rule)" stroke-width="1"/>
+    <rect x="56" y="144" width="16" height="16" rx="4" fill="var(--mgwk-product-brightmanager-mark)"/>
+    <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="80" y="156.942" font-size="14" font-weight="500" fill="var(--mgwk-ink)" textLength="76.5" lengthAdjust="spacing">New Report</text>
+    <rect x="56" y="176" width="16" height="16" rx="4" fill="var(--mgwk-bar-faint)"/>
+    <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="80" y="188.942" font-size="14" font-weight="500" fill="var(--mgwk-bar)" textLength="72.4" lengthAdjust="spacing">My Reports</text>
+    <rect x="56" y="208" width="16" height="16" rx="4" fill="var(--mgwk-bar-faint)"/>
+    <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="80" y="220.942" font-size="14" font-weight="500" fill="var(--mgwk-bar)" textLength="44.7" lengthAdjust="spacing">Shared</text>
+    <rect x="176" y="128" width="404" height="297" fill="var(--mgwk-panel-alt)"/>
+    <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="200" y="175.12" font-size="20" font-weight="700" fill="var(--mgwk-ink)"
+          textLength="190.3" lengthAdjust="spacing">Productivity by Staff</text>
+    <rect x="433.6" y="152" width="122.4" height="32" rx="6" fill="var(--mgwk-product-brightmanager-mark)"/>
+    <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="449.6" y="172.942" font-size="14" font-weight="500" fill="var(--mgwk-invert)"
+          textLength="90.4" lengthAdjust="spacing">SAVE REPORT</text>
+    <rect x="200.5" y="208.5" width="355" height="191" rx="12" fill="var(--mgwk-panel)" stroke="var(--mgwk-border)" stroke-width="1"/>
+    <g data-mgwk-part="table" data-mgwk-width="324" transform="translate(216 224)"
+       data-mgwk-columns='[{"label": "Staff name", "w": 68.9}, {"label": "Logged", "w": 48.7}, {"label": "Productivity", "w": 78.2}]'
+       data-mgwk-rows='[[{"t": "Aoife Byrne", "w": 74.5}, {"t": "42 hrs", "w": 40}, {"t": "105.00%", "w": 55, "chip": "pe-60", "fill": "pe-600"}], [{"t": "Siobhán M.", "w": 71.4}, {"t": "31 hrs", "w": 38.3}, {"t": "77.50%", "w": 44.8, "chip": "cr-60", "fill": "cr-700"}], [{"t": "Conor Daly", "w": 73.4}, {"t": "44 hrs", "w": 40.5}, {"t": "110.00%", "w": 54.1, "chip": "pe-60", "fill": "pe-600"}], [{"t": "Róisín Hayes", "w": 81.4}, {"t": "48 hrs", "w": 40.5}, {"t": "120.00%", "w": 55.2, "chip": "pe-60", "fill": "pe-600"}]]'>
+      <rect width="324" height="32" rx="6" fill="var(--mgwk-panel-alt)"/>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="16" y="20.94" font-size="14" font-weight="500" fill="var(--mgwk-ink)" textLength="68.9" lengthAdjust="spacing">Staff name</text>
+      <g transform="translate(88.9 8)"><path d="M8 3.5 L11.5 7 L4.5 7 Z" fill="var(--mgwk-bar)"/><path d="M8 12.5 L4.5 9 L11.5 9 Z" fill="var(--mgwk-bar)"/></g>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="123" y="20.94" font-size="14" font-weight="500" fill="var(--mgwk-ink)" textLength="48.7" lengthAdjust="spacing">Logged</text>
+      <g transform="translate(175.7 8)"><path d="M8 3.5 L11.5 7 L4.5 7 Z" fill="var(--mgwk-bar)"/><path d="M8 12.5 L4.5 9 L11.5 9 Z" fill="var(--mgwk-bar)"/></g>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="209.8" y="20.94" font-size="14" font-weight="500" fill="var(--mgwk-ink)" textLength="78.2" lengthAdjust="spacing">Productivity</text>
+      <g transform="translate(292 8)"><path d="M8 3.5 L11.5 7 L4.5 7 Z" fill="var(--mgwk-bar)"/><path d="M8 12.5 L4.5 9 L11.5 9 Z" fill="var(--mgwk-bar)"/></g>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="16" y="52.94" font-size="14" font-weight="500" fill="var(--mgwk-bar-strong)" textLength="74.5" lengthAdjust="spacing">Aoife Byrne</text>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="151.7" y="52.94" font-size="14" font-weight="500" fill="var(--mgwk-bar-strong)" textLength="40" lengthAdjust="spacing">42 hrs</text>
+      <rect x="237" y="36" width="71" height="24" rx="6" fill="var(--mgwk-pe-60)"/>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="245" y="52.94" font-size="14" font-weight="500" fill="var(--mgwk-pe-600)" textLength="55" lengthAdjust="spacing">105.00%</text>
+      <line x1="0" y1="64" x2="324" y2="64" stroke="var(--mgwk-rule)" stroke-width="1"/>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="16" y="84.94" font-size="14" font-weight="500" fill="var(--mgwk-bar-strong)" textLength="71.4" lengthAdjust="spacing">Siobhán M.</text>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="153.4" y="84.94" font-size="14" font-weight="500" fill="var(--mgwk-bar-strong)" textLength="38.3" lengthAdjust="spacing">31 hrs</text>
+      <rect x="247.2" y="68" width="60.8" height="24" rx="6" fill="var(--mgwk-cr-60)"/>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="255.2" y="84.94" font-size="14" font-weight="500" fill="var(--mgwk-cr-700)" textLength="44.8" lengthAdjust="spacing">77.50%</text>
+      <line x1="0" y1="96" x2="324" y2="96" stroke="var(--mgwk-rule)" stroke-width="1"/>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="16" y="116.94" font-size="14" font-weight="500" fill="var(--mgwk-bar-strong)" textLength="73.4" lengthAdjust="spacing">Conor Daly</text>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="151.2" y="116.94" font-size="14" font-weight="500" fill="var(--mgwk-bar-strong)" textLength="40.5" lengthAdjust="spacing">44 hrs</text>
+      <rect x="237.9" y="100" width="70.1" height="24" rx="6" fill="var(--mgwk-pe-60)"/>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="245.9" y="116.94" font-size="14" font-weight="500" fill="var(--mgwk-pe-600)" textLength="54.1" lengthAdjust="spacing">110.00%</text>
+      <line x1="0" y1="128" x2="324" y2="128" stroke="var(--mgwk-rule)" stroke-width="1"/>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="16" y="148.94" font-size="14" font-weight="500" fill="var(--mgwk-bar-strong)" textLength="81.4" lengthAdjust="spacing">Róisín Hayes</text>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="151.2" y="148.94" font-size="14" font-weight="500" fill="var(--mgwk-bar-strong)" textLength="40.5" lengthAdjust="spacing">48 hrs</text>
+      <rect x="236.8" y="132" width="71.2" height="24" rx="6" fill="var(--mgwk-pe-60)"/>
+      <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="244.8" y="148.94" font-size="14" font-weight="500" fill="var(--mgwk-pe-600)" textLength="55.2" lengthAdjust="spacing">120.00%</text>
+    </g>
+  </g>
+</svg>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mgwk-layer">
+                    <div class="mgwk-rise">
+                        <div class="mgwk-drift">
+                            <div class="mgwk-lift">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 465">
+  <defs>
+    <filter id="mgwk-elev-float-manager-productivity-ie-3-figures" x="-30%" y="-40%" width="160%" height="200%">
+      <feDropShadow dx="0" dy="2"  stdDeviation="2"  flood-color="var(--mgwk-shadow)" flood-opacity=".08"/>
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="var(--mgwk-shadow)" flood-opacity=".12"/>
+    </filter>
+  </defs>
+  <g filter="url(#mgwk-elev-float-manager-productivity-ie-3-figures)">
+    <rect x="16" y="273" width="178" height="80" rx="10" fill="var(--mgwk-panel)"/>
+  </g>
+  <circle cx="56" cy="313" r="21" fill="none" stroke="var(--mgwk-bar-faint)" stroke-width="6"/>
+  <circle id="mgwk-fx-ring" cx="56" cy="313" r="21" fill="none" stroke="var(--mgwk-product-brightmanager-mark)" stroke-width="6"
+          pathLength="100" stroke-dasharray="78 999" stroke-dashoffset="0"
+          transform="rotate(-90 56 313)"/>
+  <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="96" y="305.942" font-size="14" font-weight="500" fill="var(--mgwk-bar)"
+        textLength="63.5" lengthAdjust="spacing">Prospects</text>
+  <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="96" y="329.942" font-size="17" font-weight="700" fill="var(--mgwk-ink)"
+        textLength="21.2" lengthAdjust="spacing">40</text>
+  <g filter="url(#mgwk-elev-float-manager-productivity-ie-3-figures)">
+    <rect x="16" y="369" width="178" height="80" rx="10" fill="var(--mgwk-panel)"/>
+  </g>
+  <circle cx="56" cy="409" r="21" fill="none" stroke="var(--mgwk-bar-faint)" stroke-width="6"/>
+  <circle id="mgwk-fx-ring" cx="56" cy="409" r="21" fill="none" stroke="var(--mgwk-cr-700)" stroke-width="6"
+          pathLength="100" stroke-dasharray="88 999" stroke-dashoffset="0"
+          transform="rotate(-90 56 409)"/>
+  <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="96" y="401.942" font-size="14" font-weight="500" fill="var(--mgwk-bar)"
+        textLength="51.6" lengthAdjust="spacing">Debtors</text>
+  <text font-family="'museo-sans','Museo Sans','museo-sans-fallback',ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif" x="96" y="425.942" font-size="17" font-weight="700" fill="var(--mgwk-ink)"
+        textLength="80.5" lengthAdjust="spacing">€5,985.00</text>
+</svg>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div></div>
+            <div class="sec_copy txt-clamp stack self-start"><p>A full breakdown of BrightManager&#039;s features and workflows, giving you confidence in Bright&#039;s practice management software.</p><div class="expander-group">
+    <details id="eFB57CB2B68" class="expander">
+        <summary class="expander-summary">
+            <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/users-group.svg" class="ico ico-3xl ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+            <div class="stack stack-3xs self-center">
+                <span class="eyebrow">Client data</span>
+                <p class="txt-h2">Client data management, structured and always current.</p>
+                <div class="expander-lede stack stack-3xs"><p>Every client, contact and service sits in one structured record, with a full audit trail of what has happened and when.</p></div>
+            </div>
+            <span class="expander-toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="expander-content stack stack-2xs">
+            <div class="expander-copy stack stack-3xs"><div class="stack stack-s">
+    <div id="e6166AD7183" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Smart client search:</b> type three characters and BrightManager searches your client database, showing matches with company numbers, VAT numbers and colour-coded product indicators.</p></div>
+            
+        </div>
+    </div>
+    <div id="e740A93A2FC" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Bulk client edit:</b> update partner assignments, client managers, active services and task assignees across multiple clients at once.</p></div>
+            
+        </div>
+    </div>
+    <div id="eE5C416912B" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Client timeline:</b> an audit trail of all client activity - emails opened, documents signed, forms shared, AML checks completed - tracked and timestamped to protect your liability.</p></div>
+            
+        </div>
+    </div>
+    <div id="e2F9BF9E6A1" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Automatic prospect-to-client conversion:</b> when a BrightPropose proposal is signed, the client moves from prospect to live client - services on, tasks generated from their deadlines.</p></div>
+            
+        </div>
+    </div>
+    <div id="eA04AC38ECC" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Shared client record (coming):</b> BrightClient will sync client and contact data across BrightAccounts<wbr>Production and BrightBooks, so an address updated once is updated everywhere.</p></div>
+            
+        </div>
+    </div></div></div>
+            
+        </div>
+    </details>
+    <details id="eB00EFFBDC8" class="expander">
+        <summary class="expander-summary">
+            <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/list-check.svg" class="ico ico-3xl ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+            <div class="stack stack-3xs self-center">
+                <span class="eyebrow">Task management</span>
+                <p class="txt-h2">Task management where nothing slips, no matter who it belongs to.</p>
+                <div class="expander-lede stack stack-3xs"><p>Every piece of work is included in task management; every task has an owner, a deadline, a progress status indicator and displays a current action. Your task list is a live view across the whole practice.</p></div>
+            </div>
+            <span class="expander-toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="expander-content stack stack-2xs">
+            <div class="expander-copy stack stack-3xs"><div class="stack stack-s">
+    <div id="e5063FCCA60" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Deadline-driven task lists:</b> tasks generated automatically from compliance deadlines, including those pulled in from the CRO.</p></div>
+            
+        </div>
+    </div>
+    <div id="e944D8FD218" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Tasks in every client file:</b> view and create a client’s tasks without leaving the client file; actions sync instantly to the main task list.</p></div>
+            
+        </div>
+    </div>
+    <div id="e368FFA9E55" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Mini task list:</b> a focused view of what is most pressing for you today, without the full list.</p></div>
+            
+        </div>
+    </div>
+    <div id="e7AECB3CCE2" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Bulk actions:</b> complete, reassign or add progress notes across multiple tasks at once.</p></div>
+            
+        </div>
+    </div>
+    <div id="e7CC6EE0FD9" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Bookmarks and saved filters:</b> save frequently used views (overdue, a service, a staff member) for one-click access.</p></div>
+            
+        </div>
+    </div>
+    <div id="eEADD1DBFD4" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Latest action tracking:</b> every task records its current action, so you can see where work is progressing and where it is stuck.</p></div>
+            
+        </div>
+    </div></div></div>
+            
+        </div>
+    </details>
+    <details id="e7D3C9590F2" class="expander">
+        <summary class="expander-summary">
+            <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/shield-check.svg" class="ico ico-3xl ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+            <div class="stack stack-3xs self-center">
+                <span class="eyebrow">Compliance</span>
+                <p class="txt-h2">AML checks, risk assessments and letters of engagement. Part of the workflow. Not beside it.</p>
+                <div class="expander-lede stack stack-3xs"><p>The anti-money-laundering obligations an Irish practice carries - client due diligence, risk assessment, letters of engagement - are built into the BrightManager client file, as part of the normal onboarding flow. Not a separate system, not a spreadsheet.</p></div>
+            </div>
+            <span class="expander-toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="expander-content stack stack-2xs">
+            <div class="expander-copy stack stack-3xs"><h4>AML, ID and credit checks</h4><div class="stack stack-s">
+    <div id="eBD9199B2C2" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>AML ID and credit checks:</b> run checks on individuals and companies from the client file.</p></div>
+            
+        </div>
+    </div>
+    <div id="e9BBBB906B7" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Risk assessments with a built-in checklist:</b> complete and store each client’s risk assessment and give the client a risk rating.</p></div>
+            
+        </div>
+    </div>
+    <div id="e7349735DFE" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Results filed automatically:</b> pass or fail shown immediately, and the report filed to the client’s record.</p></div>
+            
+        </div>
+    </div></div><h4>Onboarding and letter of engagement features</h4><div class="stack stack-s">
+    <div id="e1A6F085ED2" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Onboarding, end to end:</b> automate the whole process, from professional clearance to proposal and letter of engagement.</p></div>
+            
+        </div>
+    </div>
+    <div id="e467B88AD4A" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Template-based LoEs:</b> edit the default template or create custom ones for different client types; template variables populate client data automatically.</p></div>
+            
+        </div>
+    </div>
+    <div id="e9A344646D7" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Digital signature via the client portal:</b> when a client registers on the portal, they are prompted to sign any outstanding LoEs before gaining access - no chasing.</p></div>
+            
+        </div>
+    </div>
+    <div id="eC1E55BD803" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Signed copies stored and dated automatically:</b> once signed, the LoE is filed to the client’s LoE tab and timeline, with the signed date recorded.</p></div>
+            
+        </div>
+    </div>
+    <div id="eB15D991D0B" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Multiple linked companies:</b> if a client has several companies, they are prompted to sign outstanding LoEs across all their entities in sequence.</p></div>
+            
+        </div>
+    </div>
+    <div id="e9233EF675A" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Re-signing on change of scope:</b> request a re-sign directly from the LoE tab when services or terms change.</p></div>
+            
+        </div>
+    </div></div></div>
+            
+        </div>
+    </details></div></div>
+        </div>
+    </div>
+  </div>
+</section>
+<section id="eDEEE0B4590" class="section bg-grad bg-grad-wildsand section-pad-top-none">
+  <div class="container container-wide">
+    
+    <div class="switcher switcher-wider switcher-middle switcher-xl">
+        <div class="stack self-start"><div class="sec_copy txt-clamp stack self-start"><div class="expander-group">
+    <details id="e56A59D703D" class="expander">
+        <summary class="expander-summary">
+            <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/chart-bar.svg" class="ico ico-3xl ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+            <div class="stack stack-3xs self-center">
+                <span class="eyebrow">Reporting</span>
+                <p class="txt-h2">Practice management reports</p>
+                <div class="expander-lede stack stack-3xs"><p>The Insights Hub, included with your subscription, turns practice data into practice management reports that show where profit leaks, where work stalls and what is still to be billed.</p></div>
+            </div>
+            <span class="expander-toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="expander-content stack stack-2xs">
+            <div class="expander-copy stack stack-3xs"><div class="stack stack-s">
+    <div id="eD3E92A6FCC" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Drill-down reporting:</b> move from a headline figure (e.g. aged WIP by client manager) down to the underlying entries.</p></div>
+            
+        </div>
+    </div>
+    <div id="e98E3F6AFF3" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Profitability by job and client:</b> monitor staff costs against client revenue, and see which jobs are the most and least profitable.</p></div>
+            
+        </div>
+    </div>
+    <div id="e4A7CC46692" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Time tracking:</b> see what your team is working on in real time, chargeable against non-chargeable, and invoice from work in progress.</p></div>
+            
+        </div>
+    </div>
+    <div id="e9413D2332D" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Saved reports and export:</b> keep a consistent set of weekly review reports, exported as PDF or CSV.</p></div>
+            
+        </div>
+    </div></div></div>
+            
+        </div>
+    </details>
+    <details id="eF8CD61F5B2" class="expander">
+        <summary class="expander-summary">
+            <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/mail-forward.svg" class="ico ico-3xl ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+            <div class="stack stack-3xs self-center">
+                <span class="eyebrow">Records requests</span>
+                <p class="txt-h2">Client records chased automatically with a 24 hour review window.</p>
+                <div class="expander-lede stack stack-3xs"><p>Configure BrightManager to request records and tax payments from clients by email and text at the right point in each service cycle. Requests are generated the day before they are due - giving you time to review before anything goes to the client.</p></div>
+            </div>
+            <span class="expander-toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="expander-content stack stack-2xs">
+            <div class="expander-copy stack stack-3xs"><div class="stack stack-s">
+    <div id="e42D6E4015F" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Per-service automation:</b> set up records requests for corporation tax, income tax, bookkeeping and more - each triggered at the correct point relative to that service’s deadline.</p></div>
+            
+        </div>
+    </div>
+    <div id="eC476494FFB" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Over 40 ready-to-go email templates:</b> written by a qualified accountant, personalised and fully customisable.</p></div>
+            
+        </div>
+    </div>
+    <div id="eCADB9B5806" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Custom templates with client variables:</b> build your own records-request templates that populate automatically with the client name, deadline, service details and other fields from the client file.</p></div>
+            
+        </div>
+    </div>
+    <div id="eBCE4591ED4" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>24-hour review window:</b> requests are generated at 5pm the day before they are due to send; you have 24 hours to review, amend or pause before anything leaves.</p></div>
+            
+        </div>
+    </div>
+    <div id="e13B211D552" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Global and per-client control:</b> global settings apply across all clients; override timing and templates at individual client level for clients who need a different approach.</p></div>
+            
+        </div>
+    </div>
+    <div id="e8BDB23CCD8" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Queue management:</b> pause your email queue at any time - automated emails hold until you resume.</p></div>
+            
+        </div>
+    </div></div></div>
+            
+        </div>
+    </details></div></div></div>
+        <div class="sec_copy txt-clamp stack self-start"><div class="expander-group">
+    <details id="e6D57088F56" class="expander">
+        <summary class="expander-summary">
+            <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/device-laptop.svg" class="ico ico-3xl ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+            <div class="stack stack-3xs self-center">
+                <span class="eyebrow">Client portal</span>
+                <p class="txt-h2">A secure accounting client portal your clients actually use.</p>
+                <div class="expander-lede stack stack-3xs"><p>Give every client a portal for document exchange, e-signing, form completion, and self-service access to their deadlines and engagement terms. GDPR-compliant from the ground up.</p></div>
+            </div>
+            <span class="expander-toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="expander-content stack stack-2xs">
+            <div class="expander-copy stack stack-3xs"><div class="stack stack-s">
+    <div id="e4DB68CEA7C" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Document upload and download:</b> clients drag and drop files into their portal; you see uploads immediately in the client file, and can send documents back with notes.</p></div>
+            
+        </div>
+    </div>
+    <div id="eB043A82B5D" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>E-sign requests with status tracking:</b> request client signatures on any document from BrightManager, and track whether it is awaiting signature, signed or approved.</p></div>
+            
+        </div>
+    </div>
+    <div id="eE036B67ADB" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Custom forms, chased for you:</b> issue questionnaires or data-gathering forms, and BrightManager chases late or incomplete forms automatically.</p></div>
+            
+        </div>
+    </div>
+    <div id="e285383066A" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Deadlines and tax liability view:</b> clients see the services you provide and any tax information you have shared - reducing “when is my return due?” queries.</p></div>
+            
+        </div>
+    </div>
+    <div id="eBD27D8AA4A" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p><b>Your branding:</b> a branded client portal is included on the Advanced and Premium plans.</p></div>
+            
+        </div>
+    </div></div></div>
+            
+        </div>
+    </details></div></div>
+    </div>
+  </div>
+</section>
+<section id="e191F02818B" class="section bg-grad bg-grad-killarney bg-grad-killarney-soft">
+  <div class="container container-wide">
+    
+    <div class="stack stack-l">
+        <div class="stack stack-m txt-left"><span class="sec_eyebrow eyebrow">FAQS</span><h2 class="sec_head txt-clamp txt-h2"><strong>Frequently asked questions</strong></h2></div>
+        <div class="switcher switcher-wider switcher-top switcher-xl">
+            <div class="stack self-start"><div class="sec_copy txt-clamp stack self-start"><div class="expander-group">
+    <details id="e12A568C409" class="expander">
+        <summary class="expander-summary">
+            <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/question-mark.svg" class="ico ico-l ico-frame fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+            <div class="stack stack-3xs self-center">
+                
+                <p class="txt-h3">What is BrightManager?</p>
+                
+            </div>
+            <span class="expander-toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="expander-content stack stack-2xs">
+            <div class="expander-copy stack stack-3xs"><p>BrightManager is a practice management platform that brings client onboarding, workflow and task management, communication and insights into one secure cloud system for Irish accounting practices, bookkeepers and payroll bureaus.</p></div>
+            
+        </div>
+    </details>
+    <details id="eA0D6CF8858" class="expander">
+        <summary class="expander-summary">
+            <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/question-mark.svg" class="ico ico-l ico-frame fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+            <div class="stack stack-3xs self-center">
+                
+                <p class="txt-h3">Who is BrightManager for?</p>
+                
+            </div>
+            <span class="expander-toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="expander-content stack stack-2xs">
+            <div class="expander-copy stack stack-3xs"><p>BrightManager is for professional firms managing multiple clients, recurring deadlines and compliance obligations - from bookkeeping-focused firms to payroll bureaus and full-service practices.</p></div>
+            
+        </div>
+    </details>
+    <details id="e6D852F19DA" class="expander">
+        <summary class="expander-summary">
+            <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/question-mark.svg" class="ico ico-l ico-frame fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+            <div class="stack stack-3xs self-center">
+                
+                <p class="txt-h3">Does BrightManager track CRO deadlines?</p>
+                
+            </div>
+            <span class="expander-toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="expander-content stack stack-2xs">
+            <div class="expander-copy stack stack-3xs"><p>Yes, BrightManager tracks CRO deadlines. It pulls in compliance deadlines from the CRO and turns them into tasks, so annual returns are not missed.</p></div>
+            
+        </div>
+    </details>
+    <details id="eC35DCE0BB5" class="expander">
+        <summary class="expander-summary">
+            <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/question-mark.svg" class="ico ico-l ico-frame fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+            <div class="stack stack-3xs self-center">
+                
+                <p class="txt-h3">Does BrightManager handle AML checks?</p>
+                
+            </div>
+            <span class="expander-toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="expander-content stack stack-2xs">
+            <div class="expander-copy stack stack-3xs"><p>AML risk assessments and letters of engagement are built into the client onboarding flow, and ID and credit checks can be run from the client file.</p></div>
+            
+        </div>
+    </details></div></div></div>
+            <div class="sec_copy txt-clamp stack self-start"><div class="expander-group">
+    <details id="e7061DE068D" class="expander">
+        <summary class="expander-summary">
+            <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/question-mark.svg" class="ico ico-l ico-frame fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+            <div class="stack stack-3xs self-center">
+                
+                <p class="txt-h3">Does BrightManager connect to the other Bright products?</p>
+                
+            </div>
+            <span class="expander-toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="expander-content stack stack-2xs">
+            <div class="expander-copy stack stack-3xs"><p>Yes, BrightManager connects to other Bright products. It works with BrightPropose today, and BrightClient will sync client records across BrightAccounts<wbr>Production and BrightBooks.</p></div>
+            
+        </div>
+    </details>
+    <details id="eBABA2B71A1" class="expander">
+        <summary class="expander-summary">
+            <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/question-mark.svg" class="ico ico-l ico-frame fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+            <div class="stack stack-3xs self-center">
+                
+                <p class="txt-h3">Can my whole team use it, with different roles?</p>
+                
+            </div>
+            <span class="expander-toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="expander-content stack stack-2xs">
+            <div class="expander-copy stack stack-3xs"><p>Yes. Work is assigned to owners, filing permissions can be restricted to named team members, and everyone sees a live view of tasks, deadlines and progress across the practice.</p></div>
+            
+        </div>
+    </details>
+    <details id="e49C25EBD38" class="expander">
+        <summary class="expander-summary">
+            <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/question-mark.svg" class="ico ico-l ico-frame fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+            <div class="stack stack-3xs self-center">
+                
+                <p class="txt-h3">Is my client data secure?</p>
+                
+            </div>
+            <span class="expander-toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="expander-content stack stack-2xs">
+            <div class="expander-copy stack stack-3xs"><p>Yes, client data is secure on BrightManager. BrightManager is a secure cloud system with a GDPR-compliant client portal and an audit trail of client activity.</p></div>
+            
+        </div>
+    </details>
+    <details id="eEA778DEB71" class="expander">
+        <summary class="expander-summary">
+            <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/question-mark.svg" class="ico ico-l ico-frame fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+            <div class="stack stack-3xs self-center">
+                
+                <p class="txt-h3">How much does BrightManager cost?</p>
+                
+            </div>
+            <span class="expander-toggle" aria-hidden="true"></span>
+        </summary>
+        <div class="expander-content stack stack-2xs">
+            <div class="expander-copy stack stack-3xs"><p>BrightManager is priced per user in euro and includes a 30-day free trial - see pricing below.</p></div>
+            
+        </div>
+    </details></div></div>
+        </div>
+    </div>
+  </div>
+</section><section id="eE54795493C" class="section bg-grad bg-grad-killarney bgfx-parent section-divider">
+    <div class="bgfx bgfx-squircles" aria-hidden="true"></div>
+    <div class="container container-wide">
+        <div class="stack stack-m">
+            <div class="stack stack-m txt-center"><span class="sec_eyebrow eyebrow">PRICING</span><h2 class="sec_head txt-clamp txt-h2"><strong>Simple, per-user pricing.</strong></h2><div class="sec_copy txt-clamp stack"><p>Includes a 30-day free trial.</p></div></div><div class="grid grid-m"><div class="mg-toggle" data-mg-toggle role="tablist" aria-label="Toggle"><button type="button" class="btn btn-pill mg-toggle-option is-active btn-solid btn-ki-solid" role="tab" aria-selected="true" data-mg-toggle-option="annual" data-mg-toggle-active-class="btn-solid btn-ki-solid">Annual</button><button type="button" class="btn btn-pill mg-toggle-option" role="tab" aria-selected="false" data-mg-toggle-option="monthly" data-mg-toggle-active-class="btn-solid btn-ki-solid">Monthly</button></div>
+        <article class="sub_card_price sub_card subgrid-rows-3 content-card card-light card-ws">
+            
+            <header class="card-header"><div class="card-head-wrap stack stack-3xs"><p class="card-head txt-h2">Essential</p></div></header>
+            <div class="stack stack-s"><div class="card-price-block stack stack-s"><p class="card-price-summary">Pricing is per user, for 2-12 users.</p>
+        <div class="card-price-mode stack stack-3xs" data-group="annual">
+            <p class="card-price"><span class="card-price-value">€487.20</span> <span class="card-price-vat">+VAT</span></p>
+            <p class="card-price-interval">Per year</p>
+        </div>
+        <div class="card-price-mode stack stack-3xs" data-group="monthly" hidden>
+            <p class="card-price"><span class="card-price-value">€50.75</span> <span class="card-price-vat">+VAT</span></p>
+            <p class="card-price-interval">Per month</p>
+        </div></div></div>
+            <div class="stack stack-s"><footer class="cluster cluster-2xs align-con-start cluster-start"><a class="btn btn-pill btn-l  btn-pill btn-solid btn-or-solid" href="https://meetings.hubspot.com/holly26/brightmanager-demo-one-to-one" target="_blank" rel="noopener noreferrer" aria-label="Book a Demo">Book a Demo</a></footer><div class="stack txt-left"><div class="stack stack-s">
+    <div id="e9BFFFB937C" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p>Includes a 30-day free trial.</p></div>
+            
+        </div>
+    </div></div></div></div>
+            
+        </article>
+        <article class="sub_card_price sub_card subgrid-rows-3 content-card card-light card-ws card-featured">
+            <p class="card-teaser">INCLUDES FREE USER!</p>
+            <header class="card-header"><div class="card-head-wrap stack stack-3xs"><p class="card-head txt-h2">Premium</p></div></header>
+            <div class="stack stack-s"><div class="card-price-block stack stack-s"><p class="card-price-summary">For single users on a 24-month contract</p>
+        <div class="card-price-mode stack stack-3xs" data-group="annual">
+            <p class="card-price"><span class="card-price-value">€826.50</span> <span class="card-price-vat">+VAT</span></p>
+            <p class="card-price-interval">Per year</p>
+        </div>
+        <div class="card-price-mode stack stack-3xs" data-group="monthly" hidden>
+            <p class="card-price"><span class="card-price-value">€68.87</span> <span class="card-price-vat">+VAT</span></p>
+            <p class="card-price-interval">Per month</p>
+        </div></div></div>
+            <div class="stack stack-s"><footer class="cluster cluster-2xs align-con-start cluster-start"><a class="btn btn-pill btn-l  btn-pill btn-solid btn-or-solid" href="https://meetings.hubspot.com/holly26/brightmanager-demo-one-to-one" target="_blank" rel="noopener noreferrer" aria-label="Book a Demo">Book a Demo</a></footer><div class="stack txt-left"><div class="stack stack-s">
+    <div id="eB0F78042D6" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p>Includes a Branded Client Portal.</p></div>
+            
+        </div>
+    </div>
+    <div id="e229C4C98D2" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p>Pricing &amp; Proposal Tool</p></div>
+            
+        </div>
+    </div>
+    <div id="e3360DF3E15" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p>Customer Success Membership</p></div>
+            
+        </div>
+    </div>
+    <div id="e68E0852140" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p>An additional FREE user licence!</p></div>
+            
+        </div>
+    </div></div></div></div>
+            
+        </article>
+        <article class="sub_card_price sub_card subgrid-rows-3 content-card card-light card-ws">
+            
+            <header class="card-header"><div class="card-head-wrap stack stack-3xs"><p class="card-head txt-h2">Advanced</p></div></header>
+            <div class="stack stack-s"><div class="card-price-block stack stack-s"><p class="card-price-summary">For single users 12-month contract.</p>
+        <div class="card-price-mode stack stack-3xs" data-group="annual">
+            <p class="card-price"><span class="card-price-value">€826.50</span> <span class="card-price-vat">+VAT</span></p>
+            <p class="card-price-interval">Per year</p>
+        </div>
+        <div class="card-price-mode stack stack-3xs" data-group="monthly" hidden>
+            <p class="card-price"><span class="card-price-value">€68.87</span> <span class="card-price-vat">+VAT</span></p>
+            <p class="card-price-interval">Per month</p>
+        </div></div></div>
+            <div class="stack stack-s"><footer class="cluster cluster-2xs align-con-start cluster-start"><a class="btn btn-pill btn-l  btn-pill btn-solid btn-or-solid" href="https://meetings.hubspot.com/holly26/brightmanager-demo-one-to-one" target="_blank" rel="noopener noreferrer" aria-label="Book a Demo">Book a Demo</a></footer><div class="stack txt-left"><div class="stack stack-s">
+    <div id="e120DDF7926" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p>Includes a Branded Client Portal.</p></div>
+            
+        </div>
+    </div>
+    <div id="e953682CA69" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p>Pricing &amp; Proposal Tool</p></div>
+            
+        </div>
+    </div>
+    <div id="eD164B3E17A" class="list-item">
+        <img width="24" height="24" src="https://brightsg.com/_assets/gfx/icon/check.svg" class="ico ico-l ico-frame-square fg-hue-mi-600 bg-hue-ki-300 bg-hue-lite-75" alt="" aria-hidden="true"> 
+        <div class="stack stack-2xs txt-left self-center">
+            
+            <div class="list-item-copy stack stack-3xs"><p>Customer Success Membership</p></div>
+            
+        </div>
+    </div></div></div></div>
+            
+        </article></div>
+        </div>
+    </div>
+</section><section id="e459108FA79" class="section bg-grad bg-grad-wildsand section-divider">
+    
+    <div class="container container-wide">
+        <div class="stack stack-m">
+            <div class="stack stack-m txt-center"><span class="sec_eyebrow eyebrow">GET STARTED</span><h2 class="sec_head txt-clamp txt-h2"><strong>Start managing your practice with BrightManager.</strong></h2><div class="sec_copy txt-clamp stack"><p>Try BrightManager free, or book a demo to see it alongside the Bright Accountant Suite - and talk to the team about migrating from your current practice management software.</p></div></div><div class="stack stack-m txt-center"><div class="cluster cluster-s cluster-center"><a class="btn btn-pill btn-l  btn-pill btn-solid btn-or-solid" href="https://meetings.hubspot.com/holly26/brightmanager-demo-one-to-one" target="_blank" rel="noopener noreferrer" aria-label="Book a Demo">Book a Demo</a><a class="btn btn-pill btn-l  btn-pill btn-solid btn-sb-solid" href="https://hub.brightsg.com/sign-up?brand=brightmanager" aria-label="Start Free Trial">Start Free Trial</a><a class="cta cta-text cta-text-ico-end" href="tel:+35318352074" aria-label="Prefer to Talk? Call 01 835 2074"><span class="cta-text-label">Prefer to Talk? Call 01 835 <span class="cta-text-end">2074<svg class="ico ico-current ico-s ico-tease" aria-hidden="true" color="#0e1b25" data-ver="tb_10" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><g><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></g></svg></span></span></a></div></div>
+        </div>
+    </div>
+</section></main>
+
+    <footer class="section section-l bg-grad bg-grad-paledark">
+        <div class="container container-xwide stack stack-l">
+            <div class="sidebar sidebar-top sidebar-wide sidebar-2xl">
+                <div class="sidebar-aside stack stack-s">
+                    <a href="/ie/" aria-label="Bright Home"><svg width="125" height="40" class="logo-lite" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#brightlogo"></use></g></svg></a>
+                    <p>Software for accounting practices, payroll bureaus, and businesses. Built on compliance. Designed for growth.</p><div class="cluster cluster-2xs"><a class="btn btn-pill  btn-pill btn-ghost btn-ws-ghost" href="tel:+35318352074" aria-label="Call Sales 01 835 2074"><svg class="ico ico-current ico-autosize" aria-hidden="true" color="#0e1b25" data-ver="tb_10" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><g><path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" /></g></svg> Call Sales 01 835 2074</a></div>
+                    <div class="cluster cluster-2xs" aria-label="Social media"><a href="https://www.linkedin.com/company/brightsg/" aria-label="LinkedIn"><svg class="ico ico-3xl fg-hue-or-500 fg-hue-hover-lite-20" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#linkedin"></use></g></svg></a><a href="https://x.com/BrightUKIre" aria-label="X"><svg class="ico ico-3xl fg-hue-or-500 fg-hue-hover-lite-20" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#twitter"></use></g></svg></a><a href="https://www.facebook.com/brightsoftwaregroup1" aria-label="Facebook"><svg class="ico ico-3xl fg-hue-or-500 fg-hue-hover-lite-20" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#facebook"></use></g></svg></a><a href="https://www.tiktok.com/@brightsg" aria-label="TikTok"><svg class="ico ico-3xl fg-hue-or-500 fg-hue-hover-lite-20" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#tiktok"></use></g></svg></a><a href="https://www.instagram.com/brightsoftwaregroup/" aria-label="Instagram"><svg class="ico ico-3xl fg-hue-or-500 fg-hue-hover-lite-20" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#instagram"></use></g></svg></a></div>
+                    
+                    <div class="foot-badges cluster cluster-s"><a class="foot-badge" href="https://brightsg.com/ie/trust#e31769171D1"><img src="https://a.storyblok.com/f/292033861736363/200x239/5152dab52d/cyber-essentials-plus-badge-trimmed-200.png" alt="Cyber Essentials Plus certified" width="92" height="110" loading="lazy" decoding="async"></a></div>
+                </div>
+                <div class="sidebar-main cluster cluster-between cluster-top">
+                    
+            <div class="stack stack-s">
+                <small class="eyebrow" id="eyebrow-company">COMPANY</small>
+                <ul role="list" class="stack stack-3xs option-list" aria-labelledby="eyebrow-company">
+                    
+    <li>
+        <a href="https://brightsg.com/ie/about">
+            
+            <span class="foot-item-label">About Bright</span>
+        </a>
+    </li>
+    <li>
+        <a href="https://brightsg.com/ie/about/responsibility">
+            
+            <span class="foot-item-label">Responsibility</span>
+        </a>
+    </li>
+    <li>
+        <a href="https://brightsg.com/ie/careers">
+            
+            <span class="foot-item-label">Careers</span>
+        </a>
+    </li>
+    <li>
+        <a href="https://brightsg.com/ie/support">
+            
+            <span class="foot-item-label">Support</span>
+        </a>
+    </li>
+    <li>
+        <a href="/ie/legal">
+            
+            <span class="foot-item-label">Legal</span>
+        </a>
+    </li>
+    <li>
+        <a href="https://brightsg.com/ie/trust">
+            
+            <span class="foot-item-label">Security</span>
+        </a>
+    </li>
+                </ul>
+            </div>
+            <div class="stack stack-s">
+                <small class="eyebrow" id="eyebrow-who-we-help">WHO WE HELP</small>
+                <ul role="list" class="stack stack-3xs option-list" aria-labelledby="eyebrow-who-we-help">
+                    
+    <li>
+        <a href="https://brightsg.com/ie/for/accountants">
+            <svg width="24" height="24" class="ico ico-frame-square ico-xl fg-hue-white bg-hue-sb-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#calculator"></use></g></svg>
+            <span class="foot-item-label">Accountants</span>
+        </a>
+    </li>
+    <li>
+        <a href="https://brightsg.com/ie/for/bureaus">
+            <svg width="24" height="24" class="ico ico-frame-square ico-xl fg-hue-white bg-hue-sb-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#briefcase"></use></g></svg>
+            <span class="foot-item-label">Payroll Bureaus</span>
+        </a>
+    </li>
+    <li>
+        <a href="https://brightsg.com/ie/for/businesses">
+            <svg width="24" height="24" class="ico ico-frame-square ico-xl fg-hue-white bg-hue-sb-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#building-skyscraper"></use></g></svg>
+            <span class="foot-item-label">Businesses</span>
+        </a>
+    </li>
+                </ul>
+            </div>
+            <div class="stack stack-s">
+                <small class="eyebrow" id="eyebrow-products">PRODUCTS</small>
+                <ul role="list" class="stack stack-3xs option-list" aria-labelledby="eyebrow-products">
+                    
+    <li>
+        <a href="https://brightsg.com/ie/products/brightpay-sme">
+            <svg width="24" height="24" class="ico ico-frame-square ico-xl fg-hue-white bg-hue-or-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#brightsymbol"></use></g></svg>
+            <span class="foot-item-label">BrightPay</span>
+        </a>
+    </li>
+    <li>
+        <a href="https://brightsg.com/ie/products/brightmanager">
+            <svg width="24" height="24" class="ico ico-frame-square ico-xl fg-hue-white bg-hue-ki-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#brightsymbol"></use></g></svg>
+            <span class="foot-item-label">BrightManager</span>
+        </a>
+    </li>
+    <li>
+        <a href="https://brightsg.com/ie/products/brightaccountsproduction">
+            <svg width="24" height="24" class="ico ico-frame-square ico-xl fg-hue-white bg-hue-vi-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#brightsymbol"></use></g></svg>
+            <span class="foot-item-label">BrightAccountsProduction</span>
+        </a>
+    </li>
+    <li>
+        <a href="https://brightsg.com/ie/products/timekeeper">
+            <svg width="24" height="24" class="ico ico-frame-square ico-xl fg-hue-white bg-hue-pe-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#timekeeper"></use></g></svg>
+            <span class="foot-item-label">TimeKeeper</span>
+        </a>
+    </li>
+    <li>
+        <a href="https://brightsg.com/ie/products">
+            <svg width="24" height="24" class="ico ico-frame-square ico-xl fg-hue-white bg-hue-pu-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#blocks"></use></g></svg>
+            <span class="foot-item-label">All Products</span>
+        </a>
+    </li>
+                </ul>
+            </div>
+            <div class="stack stack-s">
+                <small class="eyebrow" id="eyebrow-resources">RESOURCES</small>
+                <ul role="list" class="stack stack-3xs option-list" aria-labelledby="eyebrow-resources">
+                    
+    <li>
+        <a href="/ie/resources/">
+            
+            <span class="foot-item-label">Resource Hub</span>
+        </a>
+    </li>
+    <li>
+        <a href="/ie/resources/type/webinar/">
+            
+            <span class="foot-item-label">Webinars</span>
+        </a>
+    </li>
+    <li>
+        <a href="/ie/resources/type/blog/">
+            
+            <span class="foot-item-label">Blogs</span>
+        </a>
+    </li>
+    <li>
+        <a href="/ie/resources/type/white-paper/">
+            
+            <span class="foot-item-label">Guides & Whitepapers</span>
+        </a>
+    </li>
+    <li>
+        <a href="/ie/resources/type/case-study/">
+            
+            <span class="foot-item-label">Case Studies</span>
+        </a>
+    </li>
+    <li>
+        <a href="https://status.brightsg.com/">
+            
+            <span class="foot-item-label">Service Status</span>
+        </a>
+    </li>
+                </ul>
+            </div>
+            <div class="stack stack-s">
+                <small class="eyebrow" id="eyebrow-platform">PLATFORM</small>
+                <ul role="list" class="stack stack-3xs option-list" aria-labelledby="eyebrow-platform">
+                    
+    <li>
+        <a href="https://brightsg.com/ie/ai">
+            <svg width="24" height="24" class="ico ico-frame-square ico-xl fg-hue-white bg-hue-ca-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#briefcase"></use></g></svg>
+            <span class="foot-item-label">Bright AI</span>
+        </a>
+    </li>
+    <li>
+        <a href="https://brightsg.com/ie/connected-suite">
+            <svg width="24" height="24" class="ico ico-frame-square ico-xl fg-hue-white bg-hue-ha-500 bg-hue-base bg-hover-faux-base-scale-hue" aria-hidden="true"><g><use href="https://brightsg.com/_assets/gfx/icon/_ui_core.svg?v=B98a988a439#briefcase"></use></g></svg>
+            <span class="foot-item-label">Connected Suite</span>
+        </a>
+    </li>
+                </ul>
+            </div>
+                </div>
+            </div>
+            <div class="footer-imprint cluster cluster-between cluster-middle">
+                <small>&copy;2026 Bright Software Group. All rights reserved.</small>
+                <ul role="list" class="cluster cluster-s"><li><a href="https://brightsg.com/ie/legal/privacy-notice"><small class="eyebrow">PRIVACY</small></a></li><li><a href="https://brightsg.com/ie/legal/cookie-notice"><small class="eyebrow">COOKIES</small></a></li><li><a href="https://brightsg.com/ie/legal/website-terms"><small class="eyebrow">TERMS</small></a></li><li><a href="/ie/legal"><small class="eyebrow">LEGAL</small></a></li></ul>
+                
+            </div>
+        </div>
+    </footer><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://brightsg.com/ie/products/brightmanager#webpage","url":"https://brightsg.com/ie/products/brightmanager","isPartOf":{"@id":"https://brightsg.com/#website"},"about":{"@id":"https://brightsg.com/ie/#product-brightmanager"},"name":"BrightManager | Practice Management Software for Accountants ","description":"Accounting practice management software: manage every client, accounting task, deadline and team member's capacity from one hub, from onboarding to filing.","inLanguage":"en-IE"},{"@type":"Product","@id":"https://brightsg.com/ie/#product-brightmanager","name":"BrightManager","description":"Practice management software for accounting firms: clients, tasks, deadlines and team capacity in one place.","image":"https://a.storyblok.com/f/292033861736363/a50bd3b368/schema-prod-brightmanager.jpg","brand":{"@type":"Brand","name":"BrightManager"},"category":"Practice management software","url":"https://brightsg.com/ie/products/brightmanager","offers":[{"@type":"Offer","name":"BrightManager - Essential","url":"https://brightsg.com/ie/products/brightmanager","price":487.2,"priceCurrency":"EUR","availability":"https://schema.org/InStock","seller":{"@id":"https://brightsg.com/#organization"},"priceSpecification":{"@type":"UnitPriceSpecification","price":487.2,"priceCurrency":"EUR","valueAddedTaxIncluded":false,"referenceQuantity":{"@type":"QuantitativeValue","value":1,"unitCode":"ANN"}},"hasMerchantReturnPolicy":{"@id":"https://brightsg.com/#returnpolicy"},"shippingDetails":{"@type":"OfferShippingDetails","shippingDestination":{"@type":"DefinedRegion","addressCountry":"IE"},"shippingRate":{"@type":"MonetaryAmount","value":0,"currency":"EUR"},"deliveryTime":{"@type":"ShippingDeliveryTime","handlingTime":{"@type":"QuantitativeValue","minValue":0,"maxValue":0,"unitCode":"DAY"},"transitTime":{"@type":"QuantitativeValue","minValue":0,"maxValue":0,"unitCode":"DAY"}}}},{"@type":"Offer","name":"BrightManager - Premium","url":"https://brightsg.com/ie/products/brightmanager","price":826.5,"priceCurrency":"EUR","availability":"https://schema.org/InStock","seller":{"@id":"https://brightsg.com/#organization"},"priceSpecification":{"@type":"UnitPriceSpecification","price":826.5,"priceCurrency":"EUR","valueAddedTaxIncluded":false,"referenceQuantity":{"@type":"QuantitativeValue","value":1,"unitCode":"ANN"}},"hasMerchantReturnPolicy":{"@id":"https://brightsg.com/#returnpolicy"},"shippingDetails":{"@type":"OfferShippingDetails","shippingDestination":{"@type":"DefinedRegion","addressCountry":"IE"},"shippingRate":{"@type":"MonetaryAmount","value":0,"currency":"EUR"},"deliveryTime":{"@type":"ShippingDeliveryTime","handlingTime":{"@type":"QuantitativeValue","minValue":0,"maxValue":0,"unitCode":"DAY"},"transitTime":{"@type":"QuantitativeValue","minValue":0,"maxValue":0,"unitCode":"DAY"}}}},{"@type":"Offer","name":"BrightManager - Advanced","url":"https://brightsg.com/ie/products/brightmanager","price":826.5,"priceCurrency":"EUR","availability":"https://schema.org/InStock","seller":{"@id":"https://brightsg.com/#organization"},"priceSpecification":{"@type":"UnitPriceSpecification","price":826.5,"priceCurrency":"EUR","valueAddedTaxIncluded":false,"referenceQuantity":{"@type":"QuantitativeValue","value":1,"unitCode":"ANN"}},"hasMerchantReturnPolicy":{"@id":"https://brightsg.com/#returnpolicy"},"shippingDetails":{"@type":"OfferShippingDetails","shippingDestination":{"@type":"DefinedRegion","addressCountry":"IE"},"shippingRate":{"@type":"MonetaryAmount","value":0,"currency":"EUR"},"deliveryTime":{"@type":"ShippingDeliveryTime","handlingTime":{"@type":"QuantitativeValue","minValue":0,"maxValue":0,"unitCode":"DAY"},"transitTime":{"@type":"QuantitativeValue","minValue":0,"maxValue":0,"unitCode":"DAY"}}}}]},{"@type":"Organization","@id":"https://brightsg.com/#organization","name":"Bright","legalName":"Bright Software Group","url":"https://brightsg.com/","logo":"https://brightsg.com/_assets/gfx/logo.svg","sameAs":["https://www.linkedin.com/company/brightsg/","https://x.com/BrightUKIre","https://www.facebook.com/brightsoftwaregroup1","https://www.tiktok.com/@brightsg","https://www.instagram.com/brightsoftwaregroup/"],"hasMerchantReturnPolicy":{"@type":"MerchantReturnPolicy","@id":"https://brightsg.com/#returnpolicy","merchantReturnLink":"https://brightsg.com/termsandconditions-home/"},"hasShippingService":{"@type":"ShippingService","shippingConditions":[{"@type":"ShippingConditions","shippingDestination":{"@type":"DefinedRegion","addressCountry":"GB"},"shippingRate":{"@type":"MonetaryAmount","value":0,"currency":"GBP"},"transitTime":{"@type":"ServicePeriod","duration":{"@type":"QuantitativeValue","value":0,"unitCode":"DAY"}}},{"@type":"ShippingConditions","shippingDestination":{"@type":"DefinedRegion","addressCountry":"IE"},"shippingRate":{"@type":"MonetaryAmount","value":0,"currency":"EUR"},"transitTime":{"@type":"ServicePeriod","duration":{"@type":"QuantitativeValue","value":0,"unitCode":"DAY"}}}]},"address":{"@type":"PostalAddress","streetAddress":"Unit 35 Duleek Business Park","addressLocality":"Duleek","addressRegion":"Co. Meath","postalCode":"A92 N15E","addressCountry":"IE"},"location":[{"@type":"Place","name":"Bright, Belfast","address":{"@type":"PostalAddress","streetAddress":"Office 3, Block 1, Forestgrove Office Park","addressLocality":"Belfast","postalCode":"BT8 6AW","addressCountry":"GB"},"geo":{"@type":"GeoCoordinates","latitude":54.54935,"longitude":-5.92499}},{"@type":"Place","name":"Bright, Duleek","address":{"@type":"PostalAddress","streetAddress":"Unit 35 Duleek Business Park","addressLocality":"Duleek","addressRegion":"Co. Meath","postalCode":"A92 N15E","addressCountry":"IE"},"geo":{"@type":"GeoCoordinates","latitude":53.66276,"longitude":-6.40727}},{"@type":"Place","name":"Bright, Ipswich","address":{"@type":"PostalAddress","streetAddress":"1-5 Queen Street","addressLocality":"Ipswich","addressRegion":"Suffolk","postalCode":"IP1 1SW","addressCountry":"GB"},"geo":{"@type":"GeoCoordinates","latitude":52.05674,"longitude":1.15291}},{"@type":"Place","name":"Bright, Kolkata","address":{"@type":"PostalAddress","streetAddress":"Experis IT Building, GP Block Plot J3, Salt Lake Sector V","addressLocality":"Kolkata","addressRegion":"West Bengal","postalCode":"700091","addressCountry":"IN"},"geo":{"@type":"GeoCoordinates","latitude":22.57545,"longitude":88.43226}},{"@type":"Place","name":"Bright, Leamington Spa","address":{"@type":"PostalAddress","streetAddress":"Aura, 1 Harrison Way","addressLocality":"Leamington Spa","addressRegion":"Warwickshire","postalCode":"CV31 3HH","addressCountry":"GB"},"geo":{"@type":"GeoCoordinates","latitude":52.27416,"longitude":-1.53767}}]},{"@type":"WebSite","@id":"https://brightsg.com/#website","url":"https://brightsg.com/","name":"Bright","publisher":{"@id":"https://brightsg.com/#organization"}},{"@type":"FAQPage","@id":"https://brightsg.com/ie/products/brightmanager#faq","mainEntity":[{"@type":"Question","name":"What is BrightManager?","acceptedAnswer":{"@type":"Answer","text":"BrightManager is a practice management platform that brings client onboarding, workflow and task management, communication and insights into one secure cloud system for Irish accounting practices, bookkeepers and payroll bureaus."}},{"@type":"Question","name":"Who is BrightManager for?","acceptedAnswer":{"@type":"Answer","text":"BrightManager is for professional firms managing multiple clients, recurring deadlines and compliance obligations - from bookkeeping-focused firms to payroll bureaus and full-service practices."}},{"@type":"Question","name":"Does BrightManager track CRO deadlines?","acceptedAnswer":{"@type":"Answer","text":"Yes, BrightManager tracks CRO deadlines. It pulls in compliance deadlines from the CRO and turns them into tasks, so annual returns are not missed."}},{"@type":"Question","name":"Does BrightManager handle AML checks?","acceptedAnswer":{"@type":"Answer","text":"AML risk assessments and letters of engagement are built into the client onboarding flow, and ID and credit checks can be run from the client file."}},{"@type":"Question","name":"Does BrightManager connect to the other Bright products?","acceptedAnswer":{"@type":"Answer","text":"Yes, BrightManager connects to other Bright products. It works with BrightPropose today, and BrightClient will sync client records across BrightAccountsProduction and BrightBooks."}},{"@type":"Question","name":"Can my whole team use it, with different roles?","acceptedAnswer":{"@type":"Answer","text":"Yes. Work is assigned to owners, filing permissions can be restricted to named team members, and everyone sees a live view of tasks, deadlines and progress across the practice."}},{"@type":"Question","name":"Is my client data secure?","acceptedAnswer":{"@type":"Answer","text":"Yes, client data is secure on BrightManager. BrightManager is a secure cloud system with a GDPR-compliant client portal and an audit trail of client activity."}},{"@type":"Question","name":"How much does BrightManager cost?","acceptedAnswer":{"@type":"Answer","text":"BrightManager is priced per user in euro and includes a 30-day free trial - see pricing below."}}]}]}</script><script nonce="d1sinvlUVzXanOgwGJ7X6bZk" defer src="https://brightsg.com/_assets/site-min/bgfx_signals.js?v=B98a988a439"></script>
+<script nonce="d1sinvlUVzXanOgwGJ7X6bZk" defer src="https://brightsg.com/_assets/site-min/bgfx_squircles.js?v=B98a988a439"></script>
+<script nonce="d1sinvlUVzXanOgwGJ7X6bZk" src="https://brightsg.com/_assets/site-min/mg_slider.js?v=B98a988a439"></script>
+<script nonce="d1sinvlUVzXanOgwGJ7X6bZk" src="https://brightsg.com/_assets/site-min/mg_toggle.js?v=B98a988a439"></script>
+<!-- COOKIE PREFERENCE LINKS -->
+<script nonce="d1sinvlUVzXanOgwGJ7X6bZk">
+document.addEventListener('click', function (e) {
+  var a = e.target.closest('a[href="#cookie-preferences"]');
+  if (!a) return;
+  e.preventDefault();
+  if (typeof window.revisitCkyConsent === 'function') window.revisitCkyConsent();
+});
+</script>
+</body></html>
