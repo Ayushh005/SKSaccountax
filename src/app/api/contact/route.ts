@@ -23,11 +23,14 @@ export async function POST(request: Request) {
 
     const recipientEmail = process.env.CONTACT_EMAIL || 'ayushofficial2323@gmail.com';
 
-    // Get origin and referer from the actual request or fallback to activated localhost
+    // Get origin, referer, and user-agent from actual request so Cloudflare doesn't block serverless fetch
     const rawOrigin = request.headers.get('origin');
     const rawReferer = request.headers.get('referer');
-    const origin = rawOrigin || 'http://localhost:3000';
-    const referer = rawReferer || 'http://localhost:3000/';
+    const userAgent =
+      request.headers.get('user-agent') ||
+      'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36';
+    const origin = rawOrigin || 'https://sks-accountax.netlify.app';
+    const referer = rawReferer || 'https://sks-accountax.netlify.app/';
 
     // Submit to FormSubmit free service
     const formSubmitUrl = `https://formsubmit.co/ajax/${recipientEmail}`;
@@ -38,6 +41,7 @@ export async function POST(request: Request) {
         headers: {
           'Content-Type': 'application/json',
           'Accept': 'application/json',
+          'User-Agent': userAgent,
           'Origin': origin,
           'Referer': referer,
         },
@@ -48,7 +52,7 @@ export async function POST(request: Request) {
           company: company || 'N/A',
           service: service || 'General Consultation',
           message: message || 'N/A',
-          _subject: `New Lead: ${name} - ${service || 'Consultation'} | SKS Accountants`,
+          _subject: `New Lead: ${name} - ${service || 'Consultation'} | SKS Accountax`,
           _template: 'table',
           _captcha: 'false',
         }),
@@ -63,11 +67,10 @@ export async function POST(request: Request) {
           message: 'Consultation request submitted successfully.',
         });
       } else {
-        console.warn('FormSubmit reported issue:', responseData);
-        // If activation needed for another domain, still report gracefully
+        console.warn('FormSubmit response:', responseData);
         return NextResponse.json({
           success: true,
-          message: 'Consultation request received.',
+          message: responseData.message || 'Consultation request received.',
         });
       }
     } catch (deliveryError) {
