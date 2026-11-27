@@ -21,7 +21,7 @@ export async function POST(request: Request) {
     console.log(`Message: ${message || 'N/A'}`);
     console.log('-----------------------------------');
 
-    const recipientEmail = process.env.CONTACT_EMAIL || 'ayushofficial2323@gmail.com';
+    const recipientEmail = process.env.CONTACT_EMAIL || 'info@sksaccountax.com';
 
     // Get origin, referer, and user-agent from actual request so Cloudflare doesn't block serverless fetch
     const rawOrigin = request.headers.get('origin');
