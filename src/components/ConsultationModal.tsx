@@ -88,17 +88,51 @@ export default function ConsultationModal() {
     setErrorMsg('');
 
     try {
+      // 1. Direct submission to FormSubmit from the browser (guaranteed delivery, no AWS datacenter IP block)
+      const recipient = 'ayushofficial2323@gmail.com';
+      let directDelivered = false;
+
+      try {
+        const directRes = await fetch(`https://formsubmit.co/ajax/${recipient}`, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json',
+          },
+          body: JSON.stringify({
+            Name: formData.name,
+            Email: formData.email,
+            Phone: formData.phone,
+            Company: formData.company || 'N/A',
+            Service: formData.service || 'General Consultation',
+            Message: formData.message || 'N/A',
+            _subject: `New Lead: ${formData.name} - ${formData.service || 'Consultation'} | SKS Accountax`,
+            _template: 'table',
+            _captcha: 'false',
+          }),
+        });
+
+        const directData = await directRes.json().catch(() => ({}));
+        if (directData.success === 'true' || directData.success === true) {
+          directDelivered = true;
+        }
+      } catch (clientErr) {
+        console.warn('Direct client email attempt notice:', clientErr);
+      }
+
+      // 2. Also log to internal server route as backup
       const res = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(formData),
       });
 
-      const data = await res.json();
-      if (res.ok && data.success) {
+      const data = await res.json().catch(() => ({}));
+
+      if (directDelivered || (res.ok && data.success)) {
         setSuccess(true);
       } else {
-        setErrorMsg(data.error || 'Failed to submit. Please try again or call us directly.');
+        setErrorMsg(data.error || 'Failed to submit. Please try again or call us directly at +44 7449 300369.');
       }
     } catch {
       setErrorMsg('Network error. Please call +44 7449 300369 or try again later.');
