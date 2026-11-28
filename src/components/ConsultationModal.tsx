@@ -120,19 +120,31 @@ export default function ConsultationModal() {
         console.warn('Direct client email attempt notice:', clientErr);
       }
 
-      // 2. Also log to internal server route as backup
-      const res = await fetch('/api/contact', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(formData),
-      });
+      // 2. Fallback to server route if direct browser fetch didn't deliver (e.g. adblocker)
+      let fallbackSuccess = false;
+      let errorResponseMsg = '';
+      if (!directDelivered) {
+        try {
+          const res = await fetch('/api/contact', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(formData),
+          });
+          const data = await res.json().catch(() => ({}));
+          if (res.ok && data.success) {
+            fallbackSuccess = true;
+          } else {
+            errorResponseMsg = data.error;
+          }
+        } catch (serverErr) {
+          console.warn('Backup server route attempt notice:', serverErr);
+        }
+      }
 
-      const data = await res.json().catch(() => ({}));
-
-      if (directDelivered || (res.ok && data.success)) {
+      if (directDelivered || fallbackSuccess) {
         setSuccess(true);
       } else {
-        setErrorMsg(data.error || 'Failed to submit. Please try again or call us directly at +44 7449 300369.');
+        setErrorMsg(errorResponseMsg || 'Failed to submit. Please try again or call us directly at +44 7449 300369.');
       }
     } catch {
       setErrorMsg('Network error. Please call +44 7449 300369 or try again later.');
