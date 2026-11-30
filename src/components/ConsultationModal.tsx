@@ -89,7 +89,7 @@ export default function ConsultationModal() {
 
     try {
       // 1. Direct submission to FormSubmit from the browser (guaranteed delivery, no AWS datacenter IP block)
-      const recipient = 'skusservices@gmail.com';
+      const recipient = 'info@sksaccountax.com';
       let directDelivered = false;
 
       try {
