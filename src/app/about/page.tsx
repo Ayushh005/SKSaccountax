@@ -112,25 +112,26 @@ export default function AboutPage() {
     <div className="flex flex-col min-h-screen">
       
       {/* 1. HERO SECTION */}
-      <section className="relative bg-[#081423] text-white py-20 sm:py-28 lg:py-32 overflow-hidden flex items-center justify-center min-h-[360px] sm:min-h-[420px]">
+      <section className="relative bg-[#081423] text-white py-16 sm:py-20 overflow-hidden flex items-center min-h-[340px] sm:min-h-[420px] lg:h-[550px]">
         <div className="absolute inset-0 z-0">
           <Image
             src="/images/about/about-hero-london.jpg"
-            alt="London Tower Bridge at dusk - SKS Accountax"
+            alt="London Tower Bridge and City Hall at twilight - SKS Accountax"
             fill
             priority
-            className="object-cover object-center"
+            className="object-cover object-bottom"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#081423]/80 via-[#081423]/45 to-[#081423]/30" />
         </div>
 
-        <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 text-center">
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4 font-serif-heading tracking-tight drop-shadow-md">
-            About SKS Accountax
-          </h1>
-          <p className="text-xs sm:text-sm lg:text-base text-slate-100 font-body max-w-2xl mx-auto leading-relaxed drop-shadow">
-            Trusted Accountants &amp; Tax Advisers Supporting Businesses &amp; Individuals Across London and the UK
-          </p>
+        <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-xl text-left">
+            <h1 className="text-3xl sm:text-4xl lg:text-[44px] font-bold tracking-tight text-white mb-5 leading-[1.2] font-heading">
+              About SKS Accountax
+            </h1>
+            <p className="text-xs sm:text-[13.5px] text-slate-300 leading-relaxed font-body max-w-xl">
+              Trusted accountants and tax advisers supporting businesses and individuals across London and the UK. From everyday bookkeeping and statutory compliance to proactive tax planning and strategic business advisory, we deliver practical, reliable financial guidance tailored to your goals.
+            </p>
+          </div>
         </div>
       </section>
 

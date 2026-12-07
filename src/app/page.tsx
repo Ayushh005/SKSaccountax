@@ -121,7 +121,7 @@ export default function HomePage() {
                         src="/images/services/card-year-end-accounts.jpg"
                         alt="Year End Accounts"
                         fill
-                        className="object-cover object-top"
+                        className="object-cover object-center"
                       />
                     </div>
                     <h4 className="font-bold text-xs text-[#081423] mb-3 font-heading">Year End Accounts</h4>
