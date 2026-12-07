@@ -54,9 +54,9 @@ export default function HomePage() {
       </section>
 
       {/* 2. YOUR BUSINESS DESERVES MORE THAN JUST AN ACCOUNTANT */}
-      <section id="about" className="py-20 bg-white">
+      <section id="about" className="pt-14 pb-10 lg:pt-16 lg:pb-12 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center">
 
             {/* Left Content */}
             <div>
@@ -76,10 +76,10 @@ export default function HomePage() {
 
             {/* Right Graphic Collage */}
             <div className="flex justify-center">
-              <div className="relative w-full max-w-lg aspect-square">
+              <div className="relative w-full max-w-lg aspect-[1349/1166]">
                 <Image
                   src="/images/trusted-partner-collage.png"
-                  alt="Trusted Partner for Accounting Firms"
+                  alt="Trusted Partner Collage"
                   fill
                   className="object-contain"
                 />
@@ -91,10 +91,10 @@ export default function HomePage() {
       </section>
 
       {/* 3. OUR SERVICES MATRIX */}
-      <section id="services" className="py-20 bg-[#f8fafc]">
+      <section id="services" className="pt-12 pb-16 lg:pt-14 lg:pb-20 bg-[#f8fafc]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-          <h2 className="text-2xl sm:text-3xl font-bold text-center text-[#081423] mb-16 font-serif-heading">
+          <h2 className="text-2xl sm:text-3xl font-bold text-center text-[#081423] mb-10 font-serif-heading">
             Our Services – <span className="text-[#154e9b]">Complete Financial Support Under One Roof</span>
           </h2>
 
@@ -118,10 +118,10 @@ export default function HomePage() {
                   <div>
                     <div className="relative h-28 w-full rounded overflow-hidden mb-3">
                       <Image
-                        src="/images/discussion.jpg"
+                        src="/images/services/card-year-end-accounts.jpg"
                         alt="Year End Accounts"
                         fill
-                        className="object-cover"
+                        className="object-cover object-top"
                       />
                     </div>
                     <h4 className="font-bold text-xs text-[#081423] mb-3 font-heading">Year End Accounts</h4>
@@ -141,7 +141,7 @@ export default function HomePage() {
                   <div>
                     <div className="relative h-28 w-full rounded overflow-hidden mb-3">
                       <Image
-                        src="/images/tax-planning-spotlight.jpg"
+                        src="/images/services/card-taxation-services.jpg"
                         alt="Taxation Services"
                         fill
                         className="object-cover"
@@ -164,7 +164,7 @@ export default function HomePage() {
                   <div>
                     <div className="relative h-28 w-full rounded overflow-hidden mb-3">
                       <Image
-                        src="/images/handshake.jpg"
+                        src="/images/services/card-bookkeeping.jpg"
                         alt="Bookkeeping"
                         fill
                         className="object-cover"
@@ -187,7 +187,7 @@ export default function HomePage() {
                   <div>
                     <div className="relative h-28 w-full rounded overflow-hidden mb-3">
                       <Image
-                        src="/images/business-advisory-spotlight.jpg"
+                        src="/images/services/card-vat-returns.jpg"
                         alt="VAT Returns"
                         fill
                         className="object-cover"
@@ -210,7 +210,7 @@ export default function HomePage() {
                   <div>
                     <div className="relative h-28 w-full rounded overflow-hidden mb-3">
                       <Image
-                        src="/images/contract-signing.jpg"
+                        src="/images/services/card-payroll.jpg"
                         alt="Payroll"
                         fill
                         className="object-cover"
@@ -249,7 +249,7 @@ export default function HomePage() {
                 <div className="bg-white rounded border border-slate-200 p-4 flex flex-col sm:flex-row gap-4 items-center shadow-sm">
                   <div className="relative w-36 h-28 rounded overflow-hidden shrink-0">
                     <Image
-                      src="/images/tax-planning-meeting.jpg"
+                      src="/images/services/card-tax-planning.jpg"
                       alt="Tax Planning"
                       fill
                       className="object-cover"
@@ -285,7 +285,7 @@ export default function HomePage() {
                 <div className="bg-white rounded border border-slate-200 p-4 flex flex-col sm:flex-row gap-4 items-center shadow-sm">
                   <div className="relative w-36 h-28 rounded overflow-hidden shrink-0">
                     <Image
-                      src="/images/business-advisory-team.jpg"
+                      src="/images/services/card-business-advisory.jpg"
                       alt="Business Advisory"
                       fill
                       className="object-cover"
@@ -535,9 +535,9 @@ export default function HomePage() {
               </div>
 
               <div className="border border-slate-700/60 rounded-xl p-6 bg-[#16253c]/50">
-                <h3 className="font-bold text-sm text-white mb-2 font-heading">Cost-Effective Outsourcing</h3>
+                <h3 className="font-bold text-sm text-white mb-2 font-heading">Cost-Effective Support</h3>
                 <p className="text-xs text-slate-300 leading-relaxed font-body">
-                  Reduce operational costs with flexible outsourcing and remote staffing tailored to your firm&apos;s workload.
+                  Reduce operational costs with flexible, dedicated accounting support tailored to your business needs.
                 </p>
               </div>
 

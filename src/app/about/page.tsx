@@ -20,7 +20,7 @@ import ConsultationButton from '@/components/ConsultationButton';
 export const metadata: Metadata = {
   title: 'About Us | SKS Accountax',
   description:
-    'Empowering Accounting Firms with Dedicated Outsourcing & Staffing Solutions across London and the UK.',
+    'Trusted Accountants & Tax Advisers delivering reliable accounting, tax planning, and practical business advisory across London and the UK.',
 };
 
 const whoWeWorkWith = [
@@ -80,7 +80,7 @@ const industries = [
     title: 'Start-ups and Growing SMEs',
     badge: '08',
     icon: Rocket,
-    desc: 'End-to-end launch support, cloud software setup, financial forecasting, and scalable outsourced finance teams.',
+    desc: 'End-to-end launch support, cloud software setup, financial forecasting, and scalable dedicated finance support.',
   },
 ];
 
@@ -115,13 +115,13 @@ export default function AboutPage() {
       <section className="relative bg-[#081423] text-white py-20 sm:py-28 lg:py-32 overflow-hidden flex items-center justify-center min-h-[360px] sm:min-h-[420px]">
         <div className="absolute inset-0 z-0">
           <Image
-            src="/images/about/about-hero.jpg"
-            alt="About SKS Accountax Team"
+            src="/images/about/about-hero-london.jpg"
+            alt="London Tower Bridge at dusk - SKS Accountax"
             fill
             priority
-            className="object-cover object-[center_30%] scale-100 sm:scale-105"
+            className="object-cover object-center"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#081423]/70 via-[#081423]/35 to-[#081423]/25" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#081423]/80 via-[#081423]/45 to-[#081423]/30" />
         </div>
 
         <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 text-center">
@@ -129,7 +129,7 @@ export default function AboutPage() {
             About SKS Accountax
           </h1>
           <p className="text-xs sm:text-sm lg:text-base text-slate-100 font-body max-w-2xl mx-auto leading-relaxed drop-shadow">
-            Empowering Accounting Firms with Dedicated Outsourcing &amp; Staffing Solutions
+            Trusted Accountants &amp; Tax Advisers Supporting Businesses &amp; Individuals Across London and the UK
           </p>
         </div>
       </section>
@@ -166,7 +166,7 @@ export default function AboutPage() {
       </section>
 
       {/* 3. INDUSTRIES WE SUPPORT */}
-      <section className="py-20 bg-slate-50/50">
+      <section className="pt-16 pb-10 bg-slate-50/50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12 sm:mb-16 max-w-3xl mx-auto">
             <span className="text-[11px] font-bold uppercase tracking-[0.2em] text-[#154e9b] block mb-2 font-heading">
@@ -220,9 +220,9 @@ export default function AboutPage() {
       </section>
 
       {/* 4. OUR PROCESS */}
-      <section className="py-20 bg-white border-t border-slate-100">
+      <section className="pt-10 pb-16 bg-white border-t border-slate-100">
         <div className="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
+          <div className="text-center mb-10">
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#081423] mb-2 font-serif-heading">
               Our <span className="text-[#154e9b]">Process</span>
             </h2>
